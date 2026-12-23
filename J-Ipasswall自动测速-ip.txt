@@ -20,6 +20,7 @@ saas.sin.fan:443#31.76MB/s-HK-vless
 [2606:4700:ff00:7418:1c6c:f5a7:a72e:76fd]:443#29.33MB/s-yg4H9qcs
 [2606:4700:ff00::ea75:3e36]:443#28.80MB/s-GCNSOvIl
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#27.87MB/s-IPv6优选-02
+175b6838.baiduapk.cn:443#27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:ff00::4ce2:858a]:443#27.07MB/s-OvEOgf9E
 172.64.229.239:443#26.81MB/s-轻量cfnew-V4
 [2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443#26.73MB/s-IPv6优选-01
@@ -51,7 +52,6 @@ mfa.gov.ua:443#24.74MB/s-SG-vless
 [2606:4700:4400:db09:7e5b:a9b7:c2ca:766b]:443#24.33MB/s-IPv6优选-02
 104.18.35.239:443#24.23MB/s-laowang27-V4
 [2a06:98c1:3109:d63c:4d65:8119:4312:e09]:443#24.07MB/s-IPv6优选-04
-172.64.147.70:443#24.07MB/s-laowang27-V4
 faebce94.baiduapk.cn:443#24.06MB/s-Nv3YSrop
 [2606:4700:4403::88aa:6b7e]:443#23.95MB/s-qNlVu6cA
 cf.090227.xyz:443#23.94MB/s-SG-vless
@@ -78,14 +78,12 @@ cf.008500.xyz:443#22.65MB/s-HK-vless
 5fa144b8.baiduapk.cn:443#22.57MB/s-MZvDVSAX
 [2606:4700:4406::df7:57c6]:443#22.15MB/s-Cf-new-V6
 cdns.doon.eu.org:443#22.13MB/s-JP-vless
-175b6838.baiduapk.cn:443#21.96MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 104.18.47.225:443#21.55MB/s-3.1-V4
 [2606:4700:440d::e9a0:78a1]:443#21.54MB/s-CF-46.644Mbps
 9e355828.baiduapk.cn:443#21.53MB/s-美国西部洛杉矶1-高性能-X-|-0x
 104.18.46.175:443#21.43MB/s-3.1-V4
 [2606:4700::6812:1613]:443#21.24MB/s-pLsw3Pob
 104.18.46.59:443#21.17MB/s-laowang27-V4
-[2606:4700:4407::d447:b4f7]:443#20.98MB/s-Cf-new-V6
 [2606:4700:0:59:5df:c1e1:5150:a205]:443#20.91MB/s-Shuma-V6
 ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#20.80MB/s-GggkpYuk
