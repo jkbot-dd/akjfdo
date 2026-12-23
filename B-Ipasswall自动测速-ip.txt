@@ -1,5 +1,6 @@
 172.64.229.185:443#44.78MB/s-NRT-Tokyo
 172.64.229.79:443#38.50MB/s-NRT-Tokyo
+[2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
 cf.877774.xyz:443#37.27MB/s-HK-vless
 [2606:4700:ff00::8789:6c04]:443#34.93MB/s-IPv6优选-134
 [2606:4700:ff00:b7b:f314:1d54:614e:4c9c]:443#33.71MB/s-ZRucnuOg
@@ -8,6 +9,7 @@ cf.877774.xyz:443#37.27MB/s-HK-vless
 172.64.229.230:443#32.52MB/s-数码-V4
 [2620:127:f00f:e::]:443#32.25MB/s-FRA
 [2606:4700:ff00:9557:7c96:c6b1:4d58:c206]:443#31.99MB/s-CF-66.05Mbps
+[2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#31.97MB/s-IPv6优选-113
 saas.sin.fan:443#31.76MB/s-HK-vless
 [2606:4700:ff00:5620:16d:51e2:9b35:2f1e]:443#31.73MB/s-KkOKnVUP
 [2606:4700:ff00::db0:a88a]:443#31.19MB/s-FubLqjWH
@@ -15,9 +17,12 @@ saas.sin.fan:443#31.76MB/s-HK-vless
 172.64.229.175:443#30.01MB/s-laowang27-V4
 [2606:4700:ff00:7418:1c6c:f5a7:a72e:76fd]:443#29.33MB/s-yg4H9qcs
 [2606:4700:ff00::ea75:3e36]:443#28.80MB/s-GCNSOvIl
+[2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#27.87MB/s-IPv6优选-02
 172.64.229.195:443#27.72MB/s-laowang27-V4
 [2606:4700:ff00::4ce2:858a]:443#27.07MB/s-OvEOgf9E
 172.64.229.239:443#26.81MB/s-轻量cfnew-V4
+[2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443#26.73MB/s-IPv6优选-01
+[2606:4700:9a66:1e54:efba:719f:a3e4:d2a6]:443#26.67MB/s-Next-outlook-V6
 [2606:4700:4409::b16f:bea8]:443#26.65MB/s-Cf-new-V6
 [2606:4700:440a::9f62:c8b7]:443#26.58MB/s-SIN-Singapore
 [2606:4700:4406::f11a:7604]:443#26.54MB/s-Next-Gmail-V6
@@ -29,7 +34,6 @@ saas.sin.fan:443#31.76MB/s-HK-vless
 162.159.198.1:443#25.43MB/s-edgetunnel-V4
 [2606:4700:440f::8607:1b6d]:443#25.32MB/s-Next-Gmail-V6
 [2606:4700:440c::4ede:b886]:443#25.19MB/s-AK0pavbH
-[2a06:98c1:3100::2214:bd39]:443#25.16MB/s-3.1-V6
 store.ubi.com:443#25.15MB/s-JP-vless
 [2606:4700:4408::6812:2940]:443#25.06MB/s-SIN-Singapore
 188.164.248.143:443#25.05MB/s-SIN
@@ -37,6 +41,7 @@ store.ubi.com:443#25.15MB/s-JP-vless
 mfa.gov.ua:443#24.74MB/s-SG-vless
 [2606:4700:4401::6fdd:9b1f]:443#24.73MB/s-zeNLVBoJ
 [2a06:98c1:3100:d30f:e6fe:5c8a:ac2a:acf5]:443#24.69MB/s-wDLm49Ux
+[2606:4700:8391::3d9e:b26e]:443#24.67MB/s-联通-01
 138.128.197.18:443#24.63MB/s-LAX
 [2606:4700:440a::e07:2331]:443#24.43MB/s-Next-outlook-V6
 162.159.197.1:443#24.34MB/s-轻量cfnew-V4
@@ -53,6 +58,7 @@ cf.090227.xyz:443#23.94MB/s-SG-vless
 [2606:4700:440b::6f1e:904b]:443#23.75MB/s-Cml-outlook-V6
 [2606:4700:440c::9d87:8cf2]:443#23.73MB/s-Cf-new-V6
 [2606:4700:4402:e94:694:d65f:b787:5a17]:443#23.72MB/s-IPv6优选-03
+5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
 [2606:4700:e:80f2:1c4d:9900:822:3248]:443#23.57MB/s-Cml-gmail-V6
 [2606:4700:440f::3ab2:fe95]:443#23.47MB/s-u8c5DvuP
@@ -60,10 +66,8 @@ c2.jkbotjk.kdns.fr:443#23.46MB/s-rWSZM10x
 172.64.149.5:443#23.45MB/s-laowang27-V4
 [2606:4700:4409::ee2:e79a]:443#23.35MB/s-Next-Gmail-V6
 sub.danfeng.eu.org:443#23.30MB/s-TW-vless
-[2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443#23.12MB/s-Cml-gmail-V6
 188.164.248.18:443#23.10MB/s-eWoDLI6E
 216.195.213.87:443#23.01MB/s-q5rpNi3P
-[2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#22.99MB/s-IPv6优选-113
 187.79.192.182:443#22.93MB/s-HKG
 104.18.45.128:443#22.92MB/s-轻量cfnew-V4
 cf.008500.xyz:443#22.65MB/s-HK-vless
@@ -72,7 +76,6 @@ cf.008500.xyz:443#22.65MB/s-HK-vless
 [2606:4700:4406::df7:57c6]:443#22.15MB/s-Cf-new-V6
 cdns.doon.eu.org:443#22.13MB/s-JP-vless
 175b6838.baiduapk.cn:443#21.96MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
-[2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#21.62MB/s-Cf-new-V6
 104.18.47.225:443#21.55MB/s-3.1-V4
 9e355828.baiduapk.cn:443#21.53MB/s-美国西部洛杉矶1-高性能-X-|-0x
 104.18.46.175:443#21.43MB/s-3.1-V4
@@ -82,6 +85,7 @@ cdns.doon.eu.org:443#22.13MB/s-JP-vless
 [2606:4700:4407::d447:b4f7]:443#20.98MB/s-Cf-new-V6
 [2606:4700:0:59:5df:c1e1:5150:a205]:443#20.91MB/s-Shuma-V6
 ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
+104.18.38.210:443#20.81MB/s-edgetunnel-V4
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#20.80MB/s-GggkpYuk
 [2606:4700:4404::5183:2308]:443#20.77MB/s-Cf-new-V6
 [2606:4700:4402::e566:1174]:443#20.77MB/s-UA1f5SD0
