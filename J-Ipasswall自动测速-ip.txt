@@ -46,6 +46,7 @@ mfa.gov.ua:443#24.74MB/s-SG-vless
 faebce94.baiduapk.cn:443#24.06MB/s-Nv3YSrop
 [2606:4700:4403::88aa:6b7e]:443#23.95MB/s-qNlVu6cA
 cf.090227.xyz:443#23.94MB/s-SG-vless
+12ozprophet.com:443#23.84MB/s-12ozprophet.com
 [2a06:98c1:3100:baa2:75ee:8a9f:40af:bc56]:443#23.79MB/s-jNkEbwEz
 [2a06:98c1:3104::43f6:b272]:443#23.75MB/s-IPv6优选-01
 [2606:4700:440b::6f1e:904b]:443#23.75MB/s-Cml-outlook-V6
@@ -83,7 +84,6 @@ ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#20.80MB/s-GggkpYuk
 [2606:4700:4404::5183:2308]:443#20.77MB/s-Cf-new-V6
 [2606:4700:4402::e566:1174]:443#20.77MB/s-UA1f5SD0
-12ozprophet.com:443#20.76MB/s-12ozprophet.com
 104.18.42.28:443#20.73MB/s-edgetunnel-V4
 [2606:4700:440d::e9a0:78a1]:443#20.61MB/s-IPv6优选-05
 9527.jkbotjk.kdns.fr:443#20.25MB/s-RT53hLj0
