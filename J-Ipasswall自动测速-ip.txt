@@ -50,6 +50,7 @@ cf.090227.xyz:443#23.94MB/s-SG-vless
 [2606:4700:440b::6f1e:904b]:443#23.75MB/s-Cml-outlook-V6
 [2606:4700:440c::9d87:8cf2]:443#23.73MB/s-Cf-new-V6
 [2606:4700:4402:e94:694:d65f:b787:5a17]:443#23.72MB/s-IPv6优选-03
+1dayinjune.com:443#23.67MB/s-1dayinjune.com
 [2606:4700:e:80f2:1c4d:9900:822:3248]:443#23.57MB/s-Cml-gmail-V6
 [2606:4700:440f::3ab2:fe95]:443#23.47MB/s-u8c5DvuP
 c2.jkbotjk.kdns.fr:443#23.46MB/s-rWSZM10x
