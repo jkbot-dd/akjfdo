@@ -37,6 +37,7 @@ store.ubi.com:443#25.15MB/s-JP-vless
 mfa.gov.ua:443#24.74MB/s-SG-vless
 [2606:4700:4401::6fdd:9b1f]:443#24.73MB/s-zeNLVBoJ
 [2a06:98c1:3100:d30f:e6fe:5c8a:ac2a:acf5]:443#24.69MB/s-wDLm49Ux
+[2606:4700:8391::3d9e:b26e]:443#24.67MB/s-联通-01
 138.128.197.18:443#24.63MB/s-LAX
 [2606:4700:440a::e07:2331]:443#24.43MB/s-Next-outlook-V6
 162.159.197.1:443#24.34MB/s-轻量cfnew-V4
@@ -53,6 +54,7 @@ cf.090227.xyz:443#23.94MB/s-SG-vless
 [2606:4700:440b::6f1e:904b]:443#23.75MB/s-Cml-outlook-V6
 [2606:4700:440c::9d87:8cf2]:443#23.73MB/s-Cf-new-V6
 [2606:4700:4402:e94:694:d65f:b787:5a17]:443#23.72MB/s-IPv6优选-03
+5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
 [2606:4700:e:80f2:1c4d:9900:822:3248]:443#23.57MB/s-Cml-gmail-V6
 [2606:4700:440f::3ab2:fe95]:443#23.47MB/s-u8c5DvuP
@@ -82,6 +84,7 @@ cdns.doon.eu.org:443#22.13MB/s-JP-vless
 [2606:4700:4407::d447:b4f7]:443#20.98MB/s-Cf-new-V6
 [2606:4700:0:59:5df:c1e1:5150:a205]:443#20.91MB/s-Shuma-V6
 ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
+104.18.38.210:443#20.81MB/s-edgetunnel-V4
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#20.80MB/s-GggkpYuk
 [2606:4700:4404::5183:2308]:443#20.77MB/s-Cf-new-V6
 [2606:4700:4402::e566:1174]:443#20.77MB/s-UA1f5SD0
