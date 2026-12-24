@@ -1,0 +1,51 @@
+name: Merge Passwall IP Lists
+
+on:
+  # 手动触发
+  workflow_dispatch:
+  # 定时触发（每天北京时间 08:00 运行一次，可按需修改）
+  schedule:
+    - cron: '0 */2 * * *'   # 每2小时执行一次（整点 00, 02, 04 ... 22）
+
+permissions:
+  contents: write   # 允许提交文件
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download & Merge & Deduplicate
+        run: |
+          # 下载两个源文件
+          curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/B-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt" -o B.txt
+          curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/J-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt" -o J.txt
+
+          # 合并 → 去掉空行和纯注释行 → 只取 # 前面的内容 → 去重排序
+          cat B.txt J.txt \
+            | sed 's/#.*//' \
+            | sed 's/[[:space:]]*$//' \
+            | grep -v '^$' \
+            | sort -u \
+            > "汇总-passwall自动测速.txt"
+
+          echo "===== 合并结果预览（前 30 行）====="
+          head -n 30 "汇总-passwall自动测速.txt"
+          echo "===== 总行数 ====="
+          wc -l "汇总-passwall自动测速.txt"
+
+      - name: Commit and Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          
+          # 只有内容有变化才提交
+          if git diff --quiet "汇总-passwall自动测速.txt"; then
+            echo "文件无变化，跳过提交"
+          else
+            git add "汇总-passwall自动测速.txt"
+            git commit -m "自动更新：汇总-passwall自动测速.txt $(date +'%Y-%m-%d %H:%M:%S')"
+            git push
+          fi
