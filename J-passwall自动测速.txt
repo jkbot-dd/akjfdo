@@ -88,6 +88,7 @@ ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#20.80MB/s-GggkpYuk
 [2606:4700:4404::5183:2308]:443#20.77MB/s-Cf-new-V6
 [2606:4700:4402::e566:1174]:443#20.77MB/s-UA1f5SD0
+100percentpure.com:443#20.74MB/s-100percentpure.com
 104.18.42.28:443#20.73MB/s-edgetunnel-V4
 [2606:4700:440d:5c4e:103d:efd5:e660:5bd7]:443#20.27MB/s-Shuma-V6
 9527.jkbotjk.kdns.fr:443#20.25MB/s-RT53hLj0
