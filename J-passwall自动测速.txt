@@ -23,6 +23,7 @@ saas.sin.fan:443#36.94MB/s-HK-vless
 216.195.213.87:443#28.45MB/s-LAX
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#27.87MB/s-IPv6优选-02
 175b6838.baiduapk.cn:443#27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
+1994ruiwen.com:443#27.32MB/s-1994ruiwen.com
 [2606:4700:ff00::4ce2:858a]:443#27.07MB/s-OvEOgf9E
 14c6de6a.baiduapk.cn:443#27.06MB/s-美国东部纽约1-X-|-0x
 [2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443#26.73MB/s-IPv6优选-01
