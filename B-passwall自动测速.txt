@@ -24,7 +24,7 @@ saas.sin.fan:443#36.94MB/s-HK-vless
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#27.87MB/s-IPv6优选-02
 175b6838.baiduapk.cn:443#27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:ff00::4ce2:858a]:443#27.07MB/s-OvEOgf9E
-172.64.229.239:443#26.81MB/s-轻量cfnew-V4
+14c6de6a.baiduapk.cn:443#27.06MB/s-美国东部纽约1-X-|-0x
 [2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443#26.73MB/s-IPv6优选-01
 [2606:4700:9a66:1e54:efba:719f:a3e4:d2a6]:443#26.67MB/s-Next-outlook-V6
 sub.danfeng.eu.org:443#26.65MB/s-TW-vless
@@ -82,6 +82,7 @@ cdns.doon.eu.org:443#22.13MB/s-JP-vless
 104.18.46.175:443#21.43MB/s-3.1-V4
 104.18.46.59:443#21.17MB/s-laowang27-V4
 [2606:4700:0:59:5df:c1e1:5150:a205]:443#20.91MB/s-Shuma-V6
+[2606:4700:0:461d:a3e4:e693:3e02:2c35]:443#20.91MB/s-Cml-outlook-V6
 ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#20.80MB/s-GggkpYuk
 [2606:4700:4404::5183:2308]:443#20.77MB/s-Cf-new-V6
