@@ -41,11 +41,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           
-          # 只有内容有变化才提交
-          if git diff --quiet "汇总-passwall自动测速.txt"; then
+          git add "汇总-passwall自动测速.txt"
+          
+          # 只有真正有变化才提交
+          if git diff --staged --quiet; then
             echo "文件无变化，跳过提交"
           else
-            git add "汇总-passwall自动测速.txt"
             git commit -m "自动更新：汇总-passwall自动测速.txt $(date +'%Y-%m-%d %H:%M:%S')"
             git push
           fi
