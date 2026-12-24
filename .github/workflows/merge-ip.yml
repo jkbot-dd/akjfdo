@@ -22,7 +22,9 @@ jobs:
           # 下载两个源文件
           curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/B-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt" -o B.txt
           curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/J-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt" -o J.txt
+          curl -sL " https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/cfip-v6-B-J.txt" -o C.txt
 
+         
           # 合并 → 去掉空行和纯注释行 → 只取 # 前面的内容 → 去重排序
           cat B.txt J.txt \
             | sed 's/#.*//' \
