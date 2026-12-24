@@ -15,6 +15,7 @@ saas.sin.fan:443#36.94MB/s-HK-vless
 [2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#31.97MB/s-IPv6优选-113
 [2606:4700:ff00:5620:16d:51e2:9b35:2f1e]:443#31.73MB/s-KkOKnVUP
 [2606:4700:ff00::db0:a88a]:443#31.19MB/s-FubLqjWH
+[2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443#31.07MB/s-CF-68.502Mbps
 172.64.229.59:443#30.92MB/s-NRT-Tokyo
 [2a06:98c1:3100:41e8:3b33:274b:209:5552]:443#30.65MB/s-优选IPv6_SIN新加坡_75.68-#2-WS
 172.64.229.175:443#30.01MB/s-laowang27-V4
@@ -33,9 +34,9 @@ sub.danfeng.eu.org:443#26.65MB/s-TW-vless
 [2606:4700:440a::9f62:c8b7]:443#26.58MB/s-SIN-Singapore
 [2606:4700:4406::f11a:7604]:443#26.54MB/s-Next-Gmail-V6
 172.64.229.139:443#26.49MB/s-3.1-V4
+100percentpure.com:443#26.47MB/s-100percentpure.com
 172.64.229.161:443#26.26MB/s-NRT-Tokyo
 [2a06:98c1:3100:7be2:e26b:9ca9:3336:dc69]:443#26.25MB/s-优选IPv6_SIN新加坡_72.35-#5-WS
-[2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443#26.18MB/s-CF-68.502Mbps
 [2606:4700:4406::ac40:936c]:443#26.14MB/s-SIN-Singapore
 162.159.198.1:443#25.43MB/s-edgetunnel-V4
 104.18.38.210:443#25.39MB/s-laowang27-V4
@@ -88,7 +89,6 @@ ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#20.80MB/s-GggkpYuk
 [2606:4700:4404::5183:2308]:443#20.77MB/s-Cf-new-V6
 [2606:4700:4402::e566:1174]:443#20.77MB/s-UA1f5SD0
-100percentpure.com:443#20.74MB/s-100percentpure.com
 104.18.42.28:443#20.73MB/s-edgetunnel-V4
 [2606:4700:440d:5c4e:103d:efd5:e660:5bd7]:443#20.27MB/s-Shuma-V6
 9527.jkbotjk.kdns.fr:443#20.25MB/s-RT53hLj0
