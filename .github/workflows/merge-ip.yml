@@ -3,12 +3,12 @@ name: Merge Passwall IP Lists
 on:
   # 手动触发
   workflow_dispatch:
-  # 定时触发（每天北京时间 08:00 运行一次，可按需修改）
+  # 定时触发（每2小时一次）
   schedule:
-    - cron: '0 */2 * * *'   # 每2小时执行一次（整点 00, 02, 04 ... 22）
+    - cron: '0 */2 * * *'
 
 permissions:
-  contents: write   # 允许提交文件
+  contents: write
 
 jobs:
   merge:
@@ -19,14 +19,13 @@ jobs:
 
       - name: Download & Merge & Deduplicate
         run: |
-          # 下载两个源文件
+          # 下载三个源文件
           curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/B-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt" -o B.txt
           curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/J-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt" -o J.txt
           curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/cfip-v6-B-J.txt" -o C.txt
 
-         
-          # 合并 → 去掉空行和纯注释行 → 只取 # 前面的内容 → 去重排序
-          cat B.txt J.txt \
+          # 合并三个文件 → 去掉 # 后面备注 → 去掉行尾空格 → 删除空行 → 去重排序
+          cat B.txt J.txt C.txt \
             | sed 's/#.*//' \
             | sed 's/[[:space:]]*$//' \
             | grep -v '^$' \
@@ -42,10 +41,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          
+
           git add "汇总-优选ip.txt"
-          
-          # 只有真正有变化才提交
+
           if git diff --staged --quiet; then
             echo "文件无变化，跳过提交"
           else
