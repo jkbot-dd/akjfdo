@@ -3,7 +3,7 @@ name: Merge Passwall IP Lists
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 */2 * * *'
+    - cron: '22 */2 * * *'
 
 concurrency:
   group: merge-passwall-ip-lists
