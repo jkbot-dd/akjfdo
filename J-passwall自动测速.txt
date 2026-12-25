@@ -2,7 +2,9 @@ fb0f325c.baiduapk.cn:443#47.91MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 172.64.229.185:443#44.78MB/s-NRT-Tokyo
 [2606:4700:ff00:5ccb:3aab:6e2b:1c0c:658e]:443#44.36MB/s-Cml-outlook-V6
 [2606:4700:4407::162b:177b]:443#42.11MB/s-Cf-new-V6
+172.64.229.143:443#39.27MB/s-数码-V4
 cf.877774.xyz:443#38.90MB/s-HK-vless
+[2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#38.63MB/s-IPv6优选-113
 172.64.229.79:443#38.50MB/s-NRT-Tokyo
 [2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
 saas.sin.fan:443#36.94MB/s-HK-vless
@@ -17,7 +19,6 @@ saas.sin.fan:443#36.94MB/s-HK-vless
 [2620:127:f00f:e::]:443#32.25MB/s-FRA
 store.ubi.com:443#32.17MB/s-JP-vless
 [2606:4700:ff00:9557:7c96:c6b1:4d58:c206]:443#31.99MB/s-CF-66.05Mbps
-[2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#31.97MB/s-IPv6优选-113
 [2606:4700:ff00:5620:16d:51e2:9b35:2f1e]:443#31.73MB/s-KkOKnVUP
 [2606:4700:ff00::db0:a88a]:443#31.19MB/s-FubLqjWH
 [2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443#31.07MB/s-CF-68.502Mbps
@@ -66,6 +67,7 @@ faebce94.baiduapk.cn:443#24.06MB/s-Nv3YSrop
 cf.090227.xyz:443#23.94MB/s-SG-vless
 [2606:4700:4402:e94:694:d65f:b787:5a17]:443#23.86MB/s-IPv6优选-03
 12ozprophet.com:443#23.84MB/s-12ozprophet.com
+47.91.10.228:443#23.82MB/s-SJC-San-Jose
 [2a06:98c1:3100:baa2:75ee:8a9f:40af:bc56]:443#23.79MB/s-jNkEbwEz
 [2606:4700:440c::9d87:8cf2]:443#23.73MB/s-Cf-new-V6
 5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
@@ -92,6 +94,7 @@ cdns.doon.eu.org:443#22.13MB/s-JP-vless
 ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#20.80MB/s-GggkpYuk
 104.18.42.28:443#20.73MB/s-edgetunnel-V4
+b-cfip.jkbotjk.kdns.fr:443#20.59MB/s-b-cfip.jkbotjk.kdns.fr
 [2606:4700:440d:5c4e:103d:efd5:e660:5bd7]:443#20.27MB/s-Shuma-V6
 9527.jkbotjk.kdns.fr:443#20.25MB/s-RT53hLj0
 [2606:4700:440a:cc56:bbf9:6edd:c66e:ae23]:443#20.10MB/s-zcytEs9h
