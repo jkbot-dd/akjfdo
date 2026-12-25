@@ -83,6 +83,7 @@ cf.008500.xyz:443#22.65MB/s-HK-vless
 5fa144b8.baiduapk.cn:443#22.57MB/s-MZvDVSAX
 cdns.doon.eu.org:443#22.13MB/s-JP-vless
 [2606:4700:4401:95c8:1ae9:f9e3:e885:227f]:443#22.11MB/s-Next-Gmail-V6
+[2606:4700::6812:1613]:443#21.56MB/s-FRA
 104.18.47.225:443#21.55MB/s-3.1-V4
 [2606:4700:440d::e9a0:78a1]:443#21.54MB/s-CF-46.644Mbps
 9e355828.baiduapk.cn:443#21.53MB/s-美国西部洛杉矶1-高性能-X-|-0x
