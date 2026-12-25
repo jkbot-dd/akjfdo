@@ -3,29 +3,58 @@ name: Merge Passwall IP Lists
 on:
   # 手动触发
   workflow_dispatch:
-  # 定时触发（每2小时一次）
+  # 定时触发（每2小时一次，作为兜底；GitHub schedule 可能延迟/丢弃，属正常）
   schedule:
     - cron: '0 */2 * * *'
 
+# 同一时间只允许一个实例，防止并发 push 冲突
+concurrency:
+  group: merge-passwall-ip-lists
+  cancel-in-progress: false
+
+# 最小权限：只需要写 contents
 permissions:
   contents: write
 
 jobs:
   merge:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          # 用内置 token 拉取，后续 push 也用它
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Download & Merge & Deduplicate
+        shell: bash
         run: |
-          # 下载三个源文件
-          curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/B-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt" -o B.txt
-          curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/J-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt" -o J.txt
-          curl -sL "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/cfip-v6-B-J.txt" -o C.txt
+          set -euo pipefail
 
-          # 合并三个文件 → 去掉 # 后面备注 → 去掉行尾空格 → 删除空行 → 去重排序
+          SOURCES=(
+            "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/B-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt|B.txt"
+            "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/J-passwall%E8%87%AA%E5%8A%A8%E6%B5%8B%E9%80%9F.txt|J.txt"
+            "https://raw.githubusercontent.com/jkbot-dd/akjfdo/refs/heads/main/cfip-v6-B-J.txt|C.txt"
+          )
+
+          # 逐个下载，失败重试 3 次，并用 -f 让 HTTP 错误直接失败
+          for item in "${SOURCES[@]}"; do
+            url="${item%%|*}"
+            out="${item##*|}"
+            echo "Downloading $out ..."
+            curl -fsSL --retry 3 --retry-delay 5 --connect-timeout 20 "$url" -o "$out"
+            if [ ! -s "$out" ]; then
+              echo "ERROR: $out 下载为空"
+              exit 1
+            fi
+          done
+
+          # 合并 → 去 CR → 去 # 备注 → 去行尾空白 → 删空行 → 去重排序
           cat B.txt J.txt C.txt \
+            | tr -d '\r' \
             | sed 's/#.*//' \
             | sed 's/[[:space:]]*$//' \
             | grep -v '^$' \
@@ -37,8 +66,17 @@ jobs:
           echo "===== 总行数 ====="
           wc -l "汇总-优选ip.txt"
 
+          # 安全校验：结果不能为空，否则中止，避免把空文件推上去
+          if [ ! -s "汇总-优选ip.txt" ]; then
+            echo "ERROR: 合并结果为空，中止提交"
+            exit 1
+          fi
+
       - name: Commit and Push
+        shell: bash
         run: |
+          set -euo pipefail
+
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
@@ -47,6 +85,9 @@ jobs:
           if git diff --staged --quiet; then
             echo "文件无变化，跳过提交"
           else
-            git commit -m "自动更新：汇总-优选ip.txt $(date +'%Y-%m-%d %H:%M:%S')"
+            git commit -m "自动更新：汇总-优选ip.txt $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
+
+            # 推送前先 rebase，降低并发导致的 push 被拒概率
+            git pull --rebase origin main || true
             git push
           fi
