@@ -6,6 +6,7 @@ fb0f325c.baiduapk.cn:443#47.91MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 cf.877774.xyz:443#38.90MB/s-HK-vless
 [2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#38.63MB/s-IPv6优选-113
 172.64.229.79:443#38.50MB/s-NRT-Tokyo
+b-cfip.jkbotjk.kdns.fr:443#38.39MB/s-b-cfip.jkbotjk.kdns.fr
 [2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
 saas.sin.fan:443#36.94MB/s-HK-vless
 187.79.192.182:443#36.26MB/s-HKG
@@ -47,6 +48,7 @@ sub.danfeng.eu.org:443#26.65MB/s-TW-vless
 172.64.229.161:443#26.26MB/s-NRT-Tokyo
 [2a06:98c1:3100:7be2:e26b:9ca9:3336:dc69]:443#26.25MB/s-优选IPv6_SIN新加坡_72.35-#5-WS
 [2606:4700:0:f53a:b75e:5cf6:327b:7993]:443#26.22MB/s-Cml-outlook-V6
+47.91.10.228:443#25.68MB/s-SJC-San-Jose
 162.159.198.1:443#25.43MB/s-edgetunnel-V4
 104.18.38.210:443#25.39MB/s-laowang27-V4
 b5086373.baiduapk.cn:443#25.27MB/s-美国西部洛杉矶1-高性能-X-|-0x
