@@ -4,12 +4,12 @@ fb0f325c.baiduapk.cn:443#47.91MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 172.64.229.79:443#42.56MB/s-NRT-Tokyo
 [2606:4700:4407::162b:177b]:443#42.11MB/s-Cf-new-V6
 47.91.10.228:443#42.01MB/s-SJC-San-Jose
+b-cfip.jkbotjk.kdns.fr:443#41.95MB/s-b-cfip.jkbotjk.kdns.fr
+saas.sin.fan:443#39.99MB/s-HK-vless
 172.64.229.143:443#39.27MB/s-数码-V4
 cf.877774.xyz:443#38.90MB/s-HK-vless
 [2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#38.63MB/s-IPv6优选-113
-b-cfip.jkbotjk.kdns.fr:443#38.39MB/s-b-cfip.jkbotjk.kdns.fr
 [2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
-saas.sin.fan:443#36.94MB/s-HK-vless
 187.79.192.182:443#36.26MB/s-HKG
 [2606:4700:440a::9f62:c8b7]:443#35.26MB/s-SIN-Singapore
 [2606:4700:440b::6f1e:904b]:443#35.18MB/s-Cml-outlook-V6
@@ -17,6 +17,7 @@ saas.sin.fan:443#36.94MB/s-HK-vless
 [2606:4700:4406::ac40:936c]:443#33.91MB/s-SIN-Singapore
 [2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443#33.86MB/s-CF-38.609Mbps
 [2606:4700:ff00:b7b:f314:1d54:614e:4c9c]:443#33.71MB/s-ZRucnuOg
+172.64.229.59:443#33.07MB/s-NRT-Tokyo
 172.64.229.174:443#32.80MB/s-NRT-Tokyo
 [2606:4700::6812:1613]:443#32.66MB/s-FRA
 [2620:127:f00f:e::]:443#32.25MB/s-FRA
@@ -25,7 +26,6 @@ store.ubi.com:443#32.17MB/s-JP-vless
 [2606:4700:ff00:5620:16d:51e2:9b35:2f1e]:443#31.73MB/s-KkOKnVUP
 [2606:4700:ff00::db0:a88a]:443#31.19MB/s-FubLqjWH
 [2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443#31.07MB/s-CF-68.502Mbps
-172.64.229.59:443#30.92MB/s-NRT-Tokyo
 [2a06:98c1:3100:41e8:3b33:274b:209:5552]:443#30.65MB/s-优选IPv6_SIN新加坡_75.68-#2-WS
 [2606:4700:4408::6812:2940]:443#30.35MB/s-SIN-Singapore
 104.18.39.124:443#29.65MB/s-edgetunnel-V4
@@ -36,7 +36,9 @@ store.ubi.com:443#32.17MB/s-JP-vless
 216.195.213.87:443#28.45MB/s-LAX
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#27.87MB/s-IPv6优选-02
 175b6838.baiduapk.cn:443#27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
+[2606:4700:ff00:1b72:3e1a:ebd0:b9b9:603]:443#27.49MB/s-Next-outlook-V6
 1994ruiwen.com:443#27.32MB/s-1994ruiwen.com
+172.64.229.234:443#27.20MB/s-laowang27-V4
 [2606:4700:ff00::4ce2:858a]:443#27.07MB/s-OvEOgf9E
 14c6de6a.baiduapk.cn:443#27.06MB/s-美国东部纽约1-X-|-0x
 [2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443#26.78MB/s-IPv6优选-01
@@ -73,6 +75,7 @@ cf.090227.xyz:443#23.94MB/s-SG-vless
 5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
 [2606:4700:e:80f2:1c4d:9900:822:3248]:443#23.57MB/s-Cml-gmail-V6
+[2606:4700:ff00:6177:894e:4f9c:e17a:c29a]:443#23.47MB/s-Cml-gmail-V6
 [2606:4700:440f::3ab2:fe95]:443#23.47MB/s-u8c5DvuP
 c2.jkbotjk.kdns.fr:443#23.46MB/s-rWSZM10x
 [2606:4700:4407:18d5:7b38:2248:b11a:d88d]:443#23.39MB/s-Next-outlook-V6
@@ -88,7 +91,6 @@ cdns.doon.eu.org:443#22.13MB/s-JP-vless
 [2606:4700:440d::e9a0:78a1]:443#21.54MB/s-CF-46.644Mbps
 9e355828.baiduapk.cn:443#21.53MB/s-美国西部洛杉矶1-高性能-X-|-0x
 104.18.46.175:443#21.43MB/s-3.1-V4
-[2606:4700:ff00:6177:894e:4f9c:e17a:c29a]:443#21.17MB/s-IPv6优选-49
 104.18.46.59:443#21.17MB/s-laowang27-V4
 [2606:4700:0:59:5df:c1e1:5150:a205]:443#20.91MB/s-Shuma-V6
 [2606:4700:0:461d:a3e4:e693:3e02:2c35]:443#20.91MB/s-Cml-outlook-V6
