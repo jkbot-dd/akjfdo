@@ -1,854 +1,976 @@
 {
   "100percentpure.com:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.47MB/s-100percentpure.com",
+    "region": "加拿大安大略渥太华",
     "source": "B.txt",
     "speed": 26.47,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "104.18.35.239:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.23MB/s-laowang27-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 24.23,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "104.18.38.210:443": {
-    "count": 2,
+    "count": 3,
     "note": "25.39MB/s-laowang27-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 25.39,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "104.18.39.124:443": {
-    "count": 2,
+    "count": 3,
     "note": "29.65MB/s-edgetunnel-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 29.65,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "104.18.42.28:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.73MB/s-edgetunnel-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 20.73,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "104.18.45.128:443": {
-    "count": 2,
+    "count": 3,
     "note": "22.92MB/s-轻量cfnew-V4",
+    "region": "美国新泽西州纽华克",
     "source": "J.txt",
     "speed": 22.92,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "104.18.46.175:443": {
-    "count": 2,
+    "count": 3,
     "note": "21.43MB/s-3.1-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 21.43,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "104.18.46.59:443": {
-    "count": 2,
+    "count": 3,
     "note": "21.17MB/s-laowang27-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 21.17,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "104.18.47.225:443": {
-    "count": 2,
+    "count": 3,
     "note": "21.55MB/s-3.1-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 21.55,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "12ozprophet.com:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.84MB/s-12ozprophet.com",
+    "region": "加拿大安大略渥太华",
     "source": "B.txt",
     "speed": 23.84,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "138.128.197.18:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.63MB/s-LAX",
+    "region": "美国洛杉矶",
     "source": "B.txt",
     "speed": 24.63,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "14c6de6a.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "27.06MB/s-美国东部纽约1-X-|-0x",
+    "region": "美国纽约",
     "source": "B.txt",
     "speed": 27.06,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "162.159.197.1:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.34MB/s-轻量cfnew-V4",
+    "region": "加拿大安大略多伦多",
     "source": "B.txt",
     "speed": 24.34,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "162.159.198.1:443": {
-    "count": 2,
+    "count": 3,
     "note": "25.43MB/s-edgetunnel-V4",
+    "region": "加拿大安大略多伦多",
     "source": "B.txt",
     "speed": 25.43,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.149.5:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.45MB/s-laowang27-V4",
+    "region": "美国新泽西州纽华克",
     "source": "J.txt",
     "speed": 23.45,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.229.119:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.18MB/s-laowang27-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 23.18,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.229.139:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.49MB/s-3.1-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 26.49,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.229.161:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.26MB/s-NRT-Tokyo",
+    "region": "日本东京",
     "source": "B.txt",
     "speed": 26.26,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.229.174:443": {
-    "count": 2,
+    "count": 3,
     "note": "32.80MB/s-NRT-Tokyo",
+    "region": "日本东京",
     "source": "B.txt",
     "speed": 32.8,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.229.175:443": {
-    "count": 2,
+    "count": 3,
     "note": "30.01MB/s-laowang27-V4",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 30.01,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.229.185:443": {
-    "count": 2,
+    "count": 3,
     "note": "44.78MB/s-NRT-Tokyo",
+    "region": "日本东京",
     "source": "B.txt",
     "speed": 44.78,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.229.59:443": {
-    "count": 2,
+    "count": 3,
     "note": "30.92MB/s-NRT-Tokyo",
+    "region": "日本东京",
     "source": "B.txt",
     "speed": 30.92,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "172.64.229.79:443": {
-    "count": 2,
+    "count": 3,
     "note": "38.50MB/s-NRT-Tokyo",
+    "region": "日本东京",
     "source": "B.txt",
     "speed": 38.5,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "175b6838.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x",
+    "region": "美国洛杉矶",
     "source": "B.txt",
     "speed": 27.67,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "187.79.192.182:443": {
-    "count": 2,
+    "count": 3,
     "note": "36.26MB/s-HKG",
+    "region": "中国香港",
     "source": "B.txt",
     "speed": 36.26,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "188.164.248.143:443": {
-    "count": 2,
+    "count": 3,
     "note": "25.05MB/s-SIN",
+    "region": "新加坡",
     "source": "B.txt",
     "speed": 25.05,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "188.164.248.18:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.10MB/s-eWoDLI6E",
+    "region": "荷兰北荷兰省阿姆斯特丹",
     "source": "B.txt",
     "speed": 23.1,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "1994ruiwen.com:443": {
-    "count": 2,
+    "count": 3,
     "note": "27.32MB/s-1994ruiwen.com",
+    "region": "加拿大安大略渥太华",
     "source": "B.txt",
     "speed": 27.32,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "1dayinjune.com:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.67MB/s-1dayinjune.com",
+    "region": "加拿大安大略渥太华",
     "source": "B.txt",
     "speed": 23.67,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "216.195.213.87:443": {
-    "count": 2,
+    "count": 3,
     "note": "28.45MB/s-LAX",
+    "region": "美国洛杉矶",
     "source": "B.txt",
     "speed": 28.45,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "5f503213.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.68MB/s-荷兰1-高性能-X-|-0x",
+    "region": "荷兰",
     "source": "B.txt",
     "speed": 23.68,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "5fa144b8.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "22.57MB/s-MZvDVSAX",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 22.57,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "7a71e313.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.08MB/s-kXgxHul5",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 20.08,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "9527.jkbotjk.kdns.fr:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.25MB/s-RT53hLj0",
+    "region": "加拿大安大略多伦多",
     "source": "B.txt",
     "speed": 20.25,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "9e355828.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "21.53MB/s-美国西部洛杉矶1-高性能-X-|-0x",
+    "region": "美国洛杉矶",
     "source": "B.txt",
     "speed": 21.53,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:0:461d:a3e4:e693:3e02:2c35]:443": {
-    "count": 2,
-    "note": "CF-142.059Mbps",
-    "source": "C.txt",
-    "speed": 17.757375,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "20.91MB/s-Cml-outlook-V6",
+    "region": "加拿大Quebec蒙特利尔",
+    "source": "B.txt",
+    "speed": 20.91,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "[2606:4700:0:461d:a563:18ef:7d2c:7253]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-112.43Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 14.05375,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:0:46cc:1138:57bb:2b4e:1cc0]:443": {
-    "count": 2,
-    "note": "28.77MB/s-Cf-new-V6",
-    "source": "B.txt",
-    "speed": 28.77,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "CF-273.768Mbps",
+    "region": "加拿大Quebec蒙特利尔",
+    "source": "C.txt",
+    "speed": 34.221,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "[2606:4700:0:59:5df:c1e1:5150:a205]:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.91MB/s-Shuma-V6",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 20.91,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:0:6e:c869:d6b0:11b5:b5c1]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-140.834Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 17.60425,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:0:6e:ca42:1754:d5d3:fd79]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-111.448Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 13.931,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:0:6e:ca42:a092:c72f:21b2]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-103.322Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 12.91525,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:0:daa5:8d97:e85:71e7:2a7f]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-207.08Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 25.885,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:0:f53a:b75e:5cf6:327b:7993]:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.22MB/s-Cml-outlook-V6",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 26.22,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:10:88d:a45a:fc31:39c7:458b]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-234.540Mbps",
+    "region": "美国新泽西州纽华克",
     "source": "C.txt",
     "speed": 29.3175,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:10:b54a:3252:25f4:371a:2e7f]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-130.658Mbps",
+    "region": "美国新泽西州纽华克",
     "source": "C.txt",
     "speed": 16.33225,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:10:bcb7:c7b0:878:76ca:925d]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-113.634Mbps",
+    "region": "美国新泽西州纽华克",
     "source": "C.txt",
     "speed": 14.20425,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:300a:3f49:8f7a:6a0c:9fc8:bee1]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-152.999Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 19.124875,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:300a:8b82:7258:3a64:46d1:c5b9]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-219.463Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 27.432875,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:3032:a925:6cd3:ab00:2ede:4178]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-217.719Mbps",
+    "region": "美国新泽西州纽华克",
     "source": "C.txt",
     "speed": 27.214875,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4400:db09:7e5b:a9b7:c2ca:766b]:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.33MB/s-IPv6优选-02",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 24.33,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4401:95c8:1ae9:f9e3:e885:227f]:443": {
-    "count": 2,
-    "note": "22.11MB/s-Next-Gmail-V6",
-    "source": "B.txt",
-    "speed": 22.11,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "CF-192.255Mbps",
+    "region": "加拿大Quebec蒙特利尔",
+    "source": "C.txt",
+    "speed": 24.031875,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "[2606:4700:4401::6fdd:9b1f]:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.73MB/s-zeNLVBoJ",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 24.73,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4402::e566:1174]:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.77MB/s-UA1f5SD0",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 20.77,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4402:e94:694:d65f:b787:5a17]:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.86MB/s-IPv6优选-03",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 23.86,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4403::88aa:6b7e]:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.95MB/s-qNlVu6cA",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 23.95,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4406::ac40:936c]:443": {
-    "count": 2,
+    "count": 3,
     "note": "33.91MB/s-SIN-Singapore",
+    "region": "新加坡",
     "source": "B.txt",
     "speed": 33.91,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4406::f11a:7604]:443": {
-    "count": 2,
-    "note": "CF-142.117Mbps",
-    "source": "C.txt",
-    "speed": 17.764625,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "26.54MB/s-Next-Gmail-V6",
+    "region": "加拿大Quebec蒙特利尔",
+    "source": "B.txt",
+    "speed": 26.54,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "[2606:4700:4407:18d5:7b38:2248:b11a:d88d]:443": {
-    "count": 2,
-    "note": "23.39MB/s-Next-outlook-V6",
-    "source": "B.txt",
-    "speed": 23.39,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "CF-213.434Mbps",
+    "region": "加拿大Quebec蒙特利尔",
+    "source": "C.txt",
+    "speed": 26.67925,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "[2606:4700:4407::162b:177b]:443": {
-    "count": 2,
-    "note": "CF-168.428Mbps",
-    "source": "C.txt",
-    "speed": 21.0535,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "42.11MB/s-Cf-new-V6",
+    "region": "加拿大Quebec蒙特利尔",
+    "source": "B.txt",
+    "speed": 42.11,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "[2606:4700:4408::6812:2940]:443": {
-    "count": 2,
+    "count": 3,
     "note": "30.35MB/s-SIN-Singapore",
+    "region": "新加坡",
     "source": "B.txt",
     "speed": 30.35,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4409::b16f:bea8]:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.65MB/s-Cf-new-V6",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 26.65,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:4409::ee2:e79a]:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.35MB/s-Next-Gmail-V6",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 23.35,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440a::9f62:c8b7]:443": {
-    "count": 2,
+    "count": 3,
     "note": "35.26MB/s-SIN-Singapore",
+    "region": "新加坡",
     "source": "B.txt",
     "speed": 35.26,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440a::e07:2331]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-156.003Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 19.500375,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440a:cc56:bbf9:6edd:c66e:ae23]:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.10MB/s-zcytEs9h",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 20.1,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440b::6f1e:904b]:443": {
-    "count": 2,
+    "count": 3,
     "note": "35.18MB/s-Cml-outlook-V6",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 35.18,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440c::4ede:b886]:443": {
-    "count": 2,
+    "count": 3,
     "note": "25.19MB/s-AK0pavbH",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 25.19,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440c::9d87:8cf2]:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.73MB/s-Cf-new-V6",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 23.73,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440d:5c4e:103d:efd5:e660:5bd7]:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.27MB/s-Shuma-V6",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 20.27,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440d:9cc6:8304:3138:f19d:ea47]:443": {
-    "count": 2,
-    "note": "20.07MB/s-3.1-V6",
-    "source": "B.txt",
-    "speed": 20.07,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "CF-333.647Mbps",
+    "region": "加拿大Quebec蒙特利尔",
+    "source": "C.txt",
+    "speed": 41.705875,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "[2606:4700:440d::e9a0:78a1]:443": {
-    "count": 2,
+    "count": 3,
     "note": "21.54MB/s-CF-46.644Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 21.54,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440f::3ab2:fe95]:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.47MB/s-u8c5DvuP",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 23.47,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:440f:c543:52f7:a018:1de5:6312]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-104.188Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "C.txt",
     "speed": 13.0235,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:8391::3d9e:b26e]:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.67MB/s-联通-01",
+    "region": "法国法兰西岛巴黎",
     "source": "B.txt",
     "speed": 24.67,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:976d::e5bc:d4c3]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-102.012Mbps",
+    "region": "法国法兰西岛巴黎",
     "source": "C.txt",
     "speed": 12.7515,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:9a66:1e54:efba:719f:a3e4:d2a6]:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.67MB/s-Next-outlook-V6",
+    "region": "法国法兰西岛巴黎",
     "source": "B.txt",
     "speed": 26.67,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.78MB/s-IPv6优选-01",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 26.78,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:e:80f2:1c4d:9900:822:3248]:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.57MB/s-Cml-gmail-V6",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 23.57,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443": {
-    "count": 2,
+    "count": 3,
     "note": "27.87MB/s-IPv6优选-02",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 27.87,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:e:c7a1:5ab:f951:4ac5:d773]:443": {
-    "count": 2,
+    "count": 3,
     "note": "29.32MB/s-IPv6优选-03",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 29.32,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00:5620:16d:51e2:9b35:2f1e]:443": {
-    "count": 2,
+    "count": 3,
     "note": "31.73MB/s-KkOKnVUP",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 31.73,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00:5ccb:3aab:6e2b:1c0c:658e]:443": {
-    "count": 2,
-    "note": "CF-273.275Mbps",
-    "source": "C.txt",
-    "speed": 34.159375,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "34.77MB/s-Cml-outlook-V6",
+    "region": "加拿大Quebec蒙特利尔",
+    "source": "B.txt",
+    "speed": 34.77,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "[2606:4700:ff00:7418:1c6c:f5a7:a72e:76fd]:443": {
-    "count": 2,
+    "count": 3,
     "note": "29.33MB/s-yg4H9qcs",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 29.33,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443": {
-    "count": 2,
+    "count": 3,
     "note": "31.07MB/s-CF-68.502Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 31.07,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00:9557:7c96:c6b1:4d58:c206]:443": {
-    "count": 2,
+    "count": 3,
     "note": "31.99MB/s-CF-66.05Mbps",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 31.99,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00::4ce2:858a]:443": {
-    "count": 2,
+    "count": 3,
     "note": "27.07MB/s-OvEOgf9E",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 27.07,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00::8789:6c04]:443": {
-    "count": 2,
+    "count": 3,
     "note": "34.93MB/s-IPv6优选-134",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 34.93,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00::db0:a88a]:443": {
-    "count": 2,
+    "count": 3,
     "note": "31.19MB/s-FubLqjWH",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 31.19,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00::ea75:3e36]:443": {
-    "count": 2,
+    "count": 3,
     "note": "28.80MB/s-GCNSOvIl",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 28.8,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443": {
-    "count": 2,
+    "count": 3,
     "note": "31.97MB/s-IPv6优选-113",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 31.97,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2606:4700:ff00:b7b:f314:1d54:614e:4c9c]:443": {
-    "count": 2,
+    "count": 3,
     "note": "33.71MB/s-ZRucnuOg",
+    "region": "加拿大Quebec蒙特利尔",
     "source": "B.txt",
     "speed": 33.71,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2620:127:f00f:492:40ea:d86:42b:65ec]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-316.552Mbps",
+    "region": "加拿大安大略多伦多",
     "source": "C.txt",
     "speed": 39.569,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2620:127:f00f:e::]:443": {
-    "count": 2,
+    "count": 3,
     "note": "32.25MB/s-FRA",
+    "region": "德国法兰克福",
     "source": "B.txt",
     "speed": 32.25,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2620:127:f00f:fd3:597b:f605:8065:d37]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-158.077Mbps",
+    "region": "加拿大安大略多伦多",
     "source": "C.txt",
     "speed": 19.759625,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3100:41e8:3b33:274b:209:5552]:443": {
-    "count": 2,
+    "count": 3,
     "note": "30.65MB/s-优选IPv6_SIN新加坡_75.68-#2-WS",
+    "region": "新加坡",
     "source": "B.txt",
     "speed": 30.65,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3100:4a7e:aef5:748d:73fe:8e65]:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.88MB/s-Gh67JIpb",
+    "region": "英国英格兰伦敦",
     "source": "B.txt",
     "speed": 24.88,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3100:7be2:e26b:9ca9:3336:dc69]:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.25MB/s-优选IPv6_SIN新加坡_72.35-#5-WS",
+    "region": "新加坡",
     "source": "B.txt",
     "speed": 26.25,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3100::2214:bd39]:443": {
-    "count": 2,
+    "count": 3,
     "note": "37.99MB/s-3.1-V6",
+    "region": "英国英格兰伦敦",
     "source": "B.txt",
     "speed": 37.99,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3100:baa2:75ee:8a9f:40af:bc56]:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.79MB/s-jNkEbwEz",
+    "region": "英国英格兰伦敦",
     "source": "B.txt",
     "speed": 23.79,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3100:d30f:e6fe:5c8a:ac2a:acf5]:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.69MB/s-wDLm49Ux",
+    "region": "英国英格兰伦敦",
     "source": "J.txt",
     "speed": 24.69,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.80MB/s-GggkpYuk",
+    "region": "英国英格兰伦敦",
     "source": "B.txt",
     "speed": 20.8,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3102::d391:ceb8]:443": {
-    "count": 2,
+    "count": 3,
     "note": "22.60MB/s-CF-45.409Mbps",
+    "region": "英国英格兰伦敦",
     "source": "B.txt",
     "speed": 22.6,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3104::43f6:b272]:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.96MB/s-IPv6优选-01",
+    "region": "英国英格兰伦敦",
     "source": "B.txt",
     "speed": 24.96,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443": {
-    "count": 2,
+    "count": 3,
     "note": "33.86MB/s-CF-38.609Mbps",
+    "region": "英国英格兰伦敦",
     "source": "B.txt",
     "speed": 33.86,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3109:d63c:4d65:8119:4312:e09]:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.07MB/s-IPv6优选-04",
+    "region": "英国英格兰伦敦",
     "source": "B.txt",
     "speed": 24.07,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3121:c677:c614:1f96:d4bf:a723]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-152.230Mbps",
+    "region": "英国英格兰伦敦",
     "source": "C.txt",
     "speed": 19.02875,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3121:c6d4:af96:6677:59bf:faec]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-102.41Mbps",
+    "region": "英国英格兰伦敦",
     "source": "C.txt",
     "speed": 12.80125,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "[2a06:98c1:3121:cdc1:6b1b:cfe6:f0:eaa2]:443": {
-    "count": 2,
+    "count": 3,
     "note": "CF-127.429Mbps",
+    "region": "英国英格兰伦敦",
     "source": "C.txt",
     "speed": 15.928625,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "b5086373.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "25.27MB/s-美国西部洛杉矶1-高性能-X-|-0x",
+    "region": "美国洛杉矶",
     "source": "B.txt",
     "speed": 25.27,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "c2.jkbotjk.kdns.fr:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.46MB/s-rWSZM10x",
+    "region": "",
     "source": "B.txt",
     "speed": 23.46,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "cdns.doon.eu.org:443": {
-    "count": 2,
+    "count": 3,
     "note": "22.13MB/s-JP-vless",
+    "region": "日本",
     "source": "B.txt",
     "speed": 22.13,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "cf.008500.xyz:443": {
-    "count": 2,
+    "count": 3,
     "note": "22.65MB/s-HK-vless",
+    "region": "中国香港",
     "source": "B.txt",
     "speed": 22.65,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "cf.090227.xyz:443": {
-    "count": 2,
+    "count": 3,
     "note": "23.94MB/s-SG-vless",
+    "region": "新加坡",
     "source": "B.txt",
     "speed": 23.94,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "cf.877774.xyz:443": {
-    "count": 2,
+    "count": 3,
     "note": "38.90MB/s-HK-vless",
+    "region": "中国香港",
     "source": "B.txt",
     "speed": 38.9,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "ef4acd7f.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "20.88MB/s-kLnYZ1Do",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 20.88,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "faebce94.baiduapk.cn:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.06MB/s-Nv3YSrop",
+    "region": "美国新泽西州纽华克",
     "source": "B.txt",
     "speed": 24.06,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "fb0f325c.baiduapk.cn:443": {
-    "count": 2,
-    "note": "24.16MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x",
-    "source": "J.txt",
-    "speed": 24.16,
-    "ts": "2026-12-25T02:25:41.626282+00:00"
+    "count": 3,
+    "note": "47.91MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x",
+    "region": "美国洛杉矶",
+    "source": "B.txt",
+    "speed": 47.91,
+    "ts": "2026-12-25T02:34:31.716032+00:00"
   },
   "mfa.gov.ua:443": {
-    "count": 2,
+    "count": 3,
     "note": "24.74MB/s-SG-vless",
+    "region": "新加坡",
     "source": "B.txt",
     "speed": 24.74,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "saas.sin.fan:443": {
-    "count": 2,
+    "count": 3,
     "note": "36.94MB/s-HK-vless",
+    "region": "中国香港",
     "source": "B.txt",
     "speed": 36.94,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "store.ubi.com:443": {
-    "count": 2,
+    "count": 3,
     "note": "32.17MB/s-JP-vless",
+    "region": "日本",
     "source": "B.txt",
     "speed": 32.17,
     "ts": "2026-12-25T02:08:48.363427+00:00"
   },
   "sub.danfeng.eu.org:443": {
-    "count": 2,
+    "count": 3,
     "note": "26.65MB/s-TW-vless",
+    "region": "中国台湾",
     "source": "B.txt",
     "speed": 26.65,
     "ts": "2026-12-25T02:08:48.363427+00:00"
