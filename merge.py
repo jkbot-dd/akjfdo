@@ -3,6 +3,9 @@ import json
 import math
 import os
 import re
+import socket
+import time
+import urllib.request
 from datetime import datetime, timezone
 
 STATE_FILE = "ip_state.json"
@@ -32,9 +35,7 @@ UNIT_TO_MBS = {
     "kbps": 1.0 / 8000,
 }
 
-# 顺序：具体城市/机场码 → 国家/地区 → 中文关键词
 REGION_PATTERNS = [
-    # 中国
     (r"\bPEK\b|Beijing|北京", "中国北京"),
     (r"\bPVG\b|Shanghai|上海", "中国上海"),
     (r"\bCAN\b|Guangzhou|广州", "中国广州"),
@@ -69,7 +70,6 @@ REGION_PATTERNS = [
     (r"\bRMQ\b|Taichung|台中", "中国台中"),
     (r"\bHKG\b|Hong\s*Kong|香港", "中国香港"),
     (r"\bMFM\b|Macau|澳门", "中国澳门"),
-    # 日本
     (r"\bNRT\b|Narita|Tokyo|东京", "日本东京"),
     (r"\bHND\b|Haneda|羽田", "日本东京"),
     (r"\bKIX\b|Osaka|大阪", "日本大阪"),
@@ -78,11 +78,9 @@ REGION_PATTERNS = [
     (r"\bFUK\b|Fukuoka|福冈", "日本福冈"),
     (r"\bCTS\b|Sapporo|札幌", "日本札幌"),
     (r"\bOKA\b|Okinawa|冲绳", "日本冲绳"),
-    # 韩国
     (r"\bICN\b|Incheon|Seoul|首尔", "韩国首尔"),
     (r"\bGMP\b|Gimpo|金浦", "韩国首尔"),
     (r"\bPUS\b|Busan|釜山", "韩国釜山"),
-    # 新加坡/东南亚
     (r"\bSIN\b|Singapore|新加坡", "新加坡"),
     (r"\bBKK\b|Bangkok|曼谷", "泰国曼谷"),
     (r"\bDMK\b|Don\s*Mueang", "泰国曼谷"),
@@ -101,7 +99,6 @@ REGION_PATTERNS = [
     (r"\bPNH\b|Phnom\s*Penh|金边", "柬埔寨金边"),
     (r"\bRGN\b|Yangon|仰光", "缅甸仰光"),
     (r"\bVTE\b|Vientiane|万象", "老挝万象"),
-    # 南亚
     (r"\bDEL\b|Delhi|新德里", "印度新德里"),
     (r"\bBOM\b|Mumbai|孟买", "印度孟买"),
     (r"\bBLR\b|Bangalore|班加罗尔", "印度班加罗尔"),
@@ -114,7 +111,6 @@ REGION_PATTERNS = [
     (r"\bISB\b|Islamabad|伊斯兰堡", "巴基斯坦伊斯兰堡"),
     (r"\bKHI\b|Karachi|卡拉奇", "巴基斯坦卡拉奇"),
     (r"\bLHE\b|Lahore|拉合尔", "巴基斯坦拉合尔"),
-    # 中东
     (r"\bDXB\b|Dubai|迪拜", "阿联酋迪拜"),
     (r"\bAUH\b|Abu\s*Dhabi|阿布扎比", "阿联酋阿布扎比"),
     (r"\bDOH\b|Doha|多哈", "卡塔尔多哈"),
@@ -127,7 +123,6 @@ REGION_PATTERNS = [
     (r"\bAMM\b|Amman|安曼", "约旦安曼"),
     (r"\bBEY\b|Beirut|贝鲁特", "黎巴嫩贝鲁特"),
     (r"\bIKA\b|Tehran|德黑兰", "伊朗德黑兰"),
-    # 欧洲
     (r"\bLHR\b|London|伦敦", "英国伦敦"),
     (r"\bLGW\b|Gatwick", "英国伦敦"),
     (r"\bSTN\b|Stansted", "英国伦敦"),
@@ -190,7 +185,6 @@ REGION_PATTERNS = [
     (r"\bDME\b|Domodedovo", "俄罗斯莫斯科"),
     (r"\bVKO\b|Vnukovo", "俄罗斯莫斯科"),
     (r"\bLED\b|Saint\s*Petersburg|圣彼得堡", "俄罗斯圣彼得堡"),
-    # 北美
     (r"\bLAX\b|Los\s*Angeles|洛杉矶", "美国洛杉矶"),
     (r"\bSFO\b|San\s*Francisco|旧金山", "美国旧金山"),
     (r"\bSJC\b|San\s*Jose|圣何塞", "美国圣何塞"),
@@ -229,7 +223,6 @@ REGION_PATTERNS = [
     (r"\bYOW\b|Ottawa|渥太华", "加拿大渥太华"),
     (r"\bMEX\b|Mexico\s*City|墨西哥城", "墨西哥墨西哥城"),
     (r"\bCUN\b|Cancun|坎昆", "墨西哥坎昆"),
-    # 南美
     (r"\bGRU\b|Sao\s*Paulo|圣保罗", "巴西圣保罗"),
     (r"\bGIG\b|Rio\s*de\s*Janeiro|里约", "巴西里约热内卢"),
     (r"\bBSB\b|Brasilia|巴西利亚", "巴西巴西利亚"),
@@ -240,7 +233,6 @@ REGION_PATTERNS = [
     (r"\bMDE\b|Medellin|麦德林", "哥伦比亚麦德林"),
     (r"\bUIO\b|Quito|基多", "厄瓜多尔基多"),
     (r"\bCCS\b|Caracas|加拉加斯", "委内瑞拉加拉加斯"),
-    # 大洋洲
     (r"\bSYD\b|Sydney|悉尼", "澳大利亚悉尼"),
     (r"\bMEL\b|Melbourne|墨尔本", "澳大利亚墨尔本"),
     (r"\bBNE\b|Brisbane|布里斯班", "澳大利亚布里斯班"),
@@ -249,7 +241,6 @@ REGION_PATTERNS = [
     (r"\bAKL\b|Auckland|奥克兰", "新西兰奥克兰"),
     (r"\bWLG\b|Wellington|惠灵顿", "新西兰惠灵顿"),
     (r"\bCHC\b|Christchurch|基督城", "新西兰基督城"),
-    # 非洲
     (r"\bCAI\b|Cairo|开罗", "埃及开罗"),
     (r"\bJNB\b|Johannesburg|约翰内斯堡", "南非约翰内斯堡"),
     (r"\bCPT\b|Cape\s*Town|开普敦", "南非开普敦"),
@@ -261,7 +252,6 @@ REGION_PATTERNS = [
     (r"\bCMN\b|Casablanca|卡萨布兰卡", "摩洛哥卡萨布兰卡"),
     (r"\bTUN\b|Tunis|突尼斯", "突尼斯"),
     (r"\bALG\b|Algiers|阿尔及尔", "阿尔及利亚阿尔及尔"),
-    # 国家/地区兜底
     (r"\bJP\b|日本", "日本"),
     (r"\bHK\b|香港", "中国香港"),
     (r"\bTW\b|台湾", "中国台湾"),
@@ -332,7 +322,7 @@ def parse_time(note: str):
         return None
 
 
-def detect_region(note: str) -> str:
+def detect_region_local(note: str) -> str:
     text = note or ""
     for pat, name in REGION_PATTERNS:
         if re.search(pat, text, re.IGNORECASE):
@@ -343,6 +333,79 @@ def detect_region(note: str) -> str:
     if "IPV4" in up or "V4" in up:
         return "IPv4"
     return "未知地区"
+
+
+def extract_ip(addr: str) -> str:
+    a = addr.strip()
+    if a.startswith("["):
+        m = re.match(r"^\[([0-9a-fA-F:]+)\](?::\d+)?$", a)
+        if m:
+            return m.group(1)
+        return a
+    if a.count(":") == 1 and "." in a:
+        return a.split(":")[0]
+    return a
+
+
+def is_ip_literal(host: str) -> bool:
+    try:
+        socket.inet_pton(socket.AF_INET, host)
+        return True
+    except OSError:
+        pass
+    try:
+        socket.inet_pton(socket.AF_INET6, host)
+        return True
+    except OSError:
+        return False
+
+
+def resolve_host(host: str):
+    if is_ip_literal(host):
+        return host
+    try:
+        infos = socket.getaddrinfo(host, None)
+        for family, _, _, _, sockaddr in infos:
+            if family == socket.AF_INET:
+                return sockaddr[0]
+        for family, _, _, _, sockaddr in infos:
+            if family == socket.AF_INET6:
+                return sockaddr[0]
+    except Exception:
+        return None
+    return None
+
+
+def query_ip_api_batch(ips, lang="zh-CN"):
+    result = {}
+    if not ips:
+        return result
+    url = "http://ip-api.com/batch?lang=" + lang + "&fields=status,query,country,regionName,city"
+    for i in range(0, len(ips), 100):
+        batch = ips[i:i + 100]
+        data = json.dumps(batch).encode("utf-8")
+        req = urllib.request.Request(url, data=data, method="POST")
+        req.add_header("Content-Type", "application/json")
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                arr = json.loads(resp.read().decode("utf-8"))
+        except Exception as e:
+            print(f"[WARN] ip-api batch failed: {e}")
+            arr = []
+        for item in arr:
+            ip = item.get("query", "")
+            if item.get("status") != "success":
+                continue
+            parts = []
+            for key in ("country", "regionName", "city"):
+                v = (item.get(key) or "").strip()
+                if v and v not in parts:
+                    parts.append(v)
+            region = "".join(parts) if parts else "未知地区"
+            result[ip] = region
+        if i + 100 < len(ips):
+            time.sleep(4.5)
+    return result
 
 
 def load_state():
@@ -408,14 +471,53 @@ def main():
                 ):
                     candidates[addr] = rec
 
+    unknown = []
+    for addr, rec in candidates.items():
+        cached = (state.get(addr) or {}).get("region", "")
+        if cached and cached != "未知地区":
+            rec["region"] = cached
+            continue
+        local = detect_region_local(rec["note"])
+        if local not in ("未知地区", "IPv4", "IPv6"):
+            rec["region"] = local
+            continue
+        host = extract_ip(addr)
+        rec["_host"] = host
+        unknown.append(rec)
+
+    need_query = {}
+    for rec in unknown:
+        ip = resolve_host(rec["_host"])
+        if ip:
+            need_query.setdefault(ip, []).append(rec)
+        else:
+            rec["region"] = "未知地区"
+
+    unique_ips = sorted(need_query.keys())
+    online = query_ip_api_batch(unique_ips, lang="zh-CN")
+
+    for ip, recs in need_query.items():
+        region = online.get(ip, "未知地区")
+        for rec in recs:
+            rec["region"] = region
+
+    for rec in unknown:
+        if "region" not in rec:
+            rec["region"] = "未知地区"
+
+    # 失败不固化未知地区，下次重试
     for addr, rec in candidates.items():
         old = state.get(addr, {})
+        region = rec.get("region") or ""
+        if region in ("", "未知地区"):
+            region = old.get("region", "")
         state[addr] = {
             "speed": rec["speed"],
             "ts": rec["ts"].isoformat(),
             "note": rec["note"],
             "source": rec["source"],
             "count": old.get("count", 0) + 1,
+            "region": region,
         }
     save_state(state)
 
@@ -432,13 +534,13 @@ def main():
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         for _, _, _, r in scored:
-            region = detect_region(r["note"])
+            region = r.get("region") or "未知地区"
             speed_txt = f"{r['speed']:.2f}MB/s" if r["speed"] > 0 else "N/A"
             f.write(f"{r['addr']}#{region} | {speed_txt}\n")
 
-    print(f"total={len(scored)}, max_speed={max_speed:.2f} MB/s")
+    print(f"total={len(scored)}, max_speed={max_speed:.2f} MB/s, online_queried={len(unique_ips)}")
     for s, sp, neg_age, r in scored[:10]:
-        print(f"{s:.4f}  {sp:8.2f}MB/s  age={-neg_age:6.2f}h  {r['addr']}#{detect_region(r['note'])} | {sp:.2f}MB/s")
+        print(f"{s:.4f}  {sp:8.2f}MB/s  age={-neg_age:6.2f}h  {r['addr']}#{r.get('region','未知地区')} | {sp:.2f}MB/s")
 
 
 if __name__ == "__main__":
