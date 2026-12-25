@@ -4,6 +4,7 @@ import math
 import os
 import re
 import socket
+import sys
 import time
 import urllib.request
 from datetime import datetime, timezone
@@ -426,6 +427,19 @@ def save_state(state):
 def main():
     now = datetime.now(timezone.utc)
     state = load_state()
+
+    # 防重：外部 dispatch 时，若 30 分钟内已成功运行，则跳过（避免与 schedule 撞车）
+    event = os.environ.get("GITHUB_EVENT_NAME", "")
+    last_success = state.get("_meta", {}).get("last_success")
+    if event == "workflow_dispatch" and last_success:
+        try:
+            last_dt = datetime.fromisoformat(last_success)
+            if (now - last_dt).total_seconds() < 1800:
+                print(f"最近 30 分钟内已成功运行（{last_success}），跳过本次 dispatch")
+                sys.exit(0)
+        except Exception:
+            pass
+
     candidates = {}
 
     for fname, weight in SOURCES:
@@ -450,98 +464,4 @@ def main():
                 if t is None:
                     hist = state.get(addr)
                     if hist and abs(hist.get("speed", -1) - speed) < 1e-9:
-                        t = datetime.fromisoformat(hist["ts"])
-                    else:
-                        t = now
-
-                rec = {
-                    "addr": addr,
-                    "note": note,
-                    "speed": speed,
-                    "ts": t,
-                    "source": fname,
-                    "weight": weight,
-                }
-
-                prev = candidates.get(addr)
-                if prev is None or (rec["ts"], rec["speed"], rec["weight"]) > (
-                    prev["ts"],
-                    prev["speed"],
-                    prev["weight"],
-                ):
-                    candidates[addr] = rec
-
-    unknown = []
-    for addr, rec in candidates.items():
-        cached = (state.get(addr) or {}).get("region", "")
-        if cached and cached != "未知地区":
-            rec["region"] = cached
-            continue
-        local = detect_region_local(rec["note"])
-        if local not in ("未知地区", "IPv4", "IPv6"):
-            rec["region"] = local
-            continue
-        host = extract_ip(addr)
-        rec["_host"] = host
-        unknown.append(rec)
-
-    need_query = {}
-    for rec in unknown:
-        ip = resolve_host(rec["_host"])
-        if ip:
-            need_query.setdefault(ip, []).append(rec)
-        else:
-            rec["region"] = "未知地区"
-
-    unique_ips = sorted(need_query.keys())
-    online = query_ip_api_batch(unique_ips, lang="zh-CN")
-
-    for ip, recs in need_query.items():
-        region = online.get(ip, "未知地区")
-        for rec in recs:
-            rec["region"] = region
-
-    for rec in unknown:
-        if "region" not in rec:
-            rec["region"] = "未知地区"
-
-    # 失败不固化未知地区，下次重试
-    for addr, rec in candidates.items():
-        old = state.get(addr, {})
-        region = rec.get("region") or ""
-        if region in ("", "未知地区"):
-            region = old.get("region", "")
-        state[addr] = {
-            "speed": rec["speed"],
-            "ts": rec["ts"].isoformat(),
-            "note": rec["note"],
-            "source": rec["source"],
-            "count": old.get("count", 0) + 1,
-            "region": region,
-        }
-    save_state(state)
-
-    max_speed = max((r["speed"] for r in candidates.values()), default=1.0) or 1.0
-    scored = []
-    for r in candidates.values():
-        age_h = max(0.0, (now - r["ts"]).total_seconds() / 3600.0)
-        freshness = math.exp(-LAMBDA * age_h)
-        speed_score = math.log1p(r["speed"]) / math.log1p(max_speed)
-        score = speed_score * freshness * r["weight"]
-        scored.append((score, r["speed"], -age_h, r))
-
-    scored.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
-
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        for _, _, _, r in scored:
-            region = r.get("region") or "未知地区"
-            speed_txt = f"{r['speed']:.2f}MB/s" if r["speed"] > 0 else "N/A"
-            f.write(f"{r['addr']}#{region} | {speed_txt}\n")
-
-    print(f"total={len(scored)}, max_speed={max_speed:.2f} MB/s, online_queried={len(unique_ips)}")
-    for s, sp, neg_age, r in scored[:10]:
-        print(f"{s:.4f}  {sp:8.2f}MB/s  age={-neg_age:6.2f}h  {r['addr']}#{r.get('region','未知地区')} | {sp:.2f}MB/s")
-
-
-if __name__ == "__main__":
-    main()
+                        t = datetime.fromisoformat(hist["
