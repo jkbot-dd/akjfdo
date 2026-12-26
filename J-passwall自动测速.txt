@@ -92,6 +92,7 @@ cf.008500.xyz:443#22.65MB/s-HK-vless
 [2a06:98c1:3102::d391:ceb8]:443#22.60MB/s-CF-45.409Mbps
 5fa144b8.baiduapk.cn:443#22.57MB/s-MZvDVSAX
 [2606:4700:3030:cf24:72e1:1b54:6ac1:6cae]:443#22.28MB/s-Cml-gmail-V6
+cf6b46b8.baiduapk.cn:443#22.18MB/s-美国西部洛杉矶1-高性能-X-|-0x
 cdns.doon.eu.org:443#22.13MB/s-JP-vless
 [2606:4700:4401:95c8:1ae9:f9e3:e885:227f]:443#22.11MB/s-Next-Gmail-V6
 104.18.47.225:443#21.55MB/s-3.1-V4
@@ -105,7 +106,6 @@ cdns.doon.eu.org:443#22.13MB/s-JP-vless
 ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 104.18.42.28:443#20.73MB/s-edgetunnel-V4
 [2606:4700:440d:5c4e:103d:efd5:e660:5bd7]:443#20.27MB/s-Shuma-V6
-cf6b46b8.baiduapk.cn:443#20.25MB/s-美国西部洛杉矶1-高性能-X-|-0x
 9527.jkbotjk.kdns.fr:443#20.25MB/s-RT53hLj0
 [2606:4700:440a:cc56:bbf9:6edd:c66e:ae23]:443#20.10MB/s-zcytEs9h
 7a71e313.baiduapk.cn:443#20.08MB/s-kXgxHul5
