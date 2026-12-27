@@ -25,6 +25,7 @@ saas.sin.fan:443#39.99MB/s-HK-vless
 058a48cf.baiduapk.cn:443#35.18MB/s-瑞士1-X-|-0x
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#34.69MB/s-IPv6优选-02
 [2a06:98c1:3100:41e8:3b33:274b:209:5552]:443#34.54MB/s-优选IPv6_SIN新加坡_75.68-#2-WS
+b26a2987.baiduapk.cn:443#34.42MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700::6812:1613]:443#34.05MB/s-FRA
 [2606:4700:4406::ac40:936c]:443#33.91MB/s-SIN-Singapore
 [2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443#33.86MB/s-CF-38.609Mbps
@@ -34,8 +35,8 @@ saas.sin.fan:443#39.99MB/s-HK-vless
 store.ubi.com:443#32.17MB/s-JP-vless
 [2606:4700:ff00:9557:7c96:c6b1:4d58:c206]:443#31.99MB/s-CF-66.05Mbps
 [2606:4700:ff00:5620:16d:51e2:9b35:2f1e]:443#31.73MB/s-KkOKnVUP
-b26a2987.baiduapk.cn:443#31.24MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:ff00::db0:a88a]:443#31.19MB/s-FubLqjWH
+144.34.159.232:443#31.15MB/s-LAX
 100percentpure.com:443#30.73MB/s-100percentpure.com
 [2606:4700:ff00:5abd:6:79ac:f127:f9dc]:443#30.45MB/s-IPv6优选-10
 cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
@@ -50,6 +51,7 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 [2606:4700:4402:e94:694:d65f:b787:5a17]:443#28.68MB/s-CF-57.312Mbps
 216.195.213.87:443#28.45MB/s-LAX
 [2606:4700:ff00:1b72:3e1a:ebd0:b9b9:603]:443#28.17MB/s-Next-outlook-V6
+172.64.229.195:443#27.83MB/s-3.1-V4
 172.64.229.234:443#27.75MB/s-laowang27-V4
 175b6838.baiduapk.cn:443#27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2a06:98c1:3100:7be2:e26b:9ca9:3336:dc69]:443#27.63MB/s-优选IPv6_SIN新加坡_72.35-#5-WS
