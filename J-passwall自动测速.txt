@@ -9,6 +9,7 @@ cf.877774.xyz:443#42.19MB/s-HK-vless
 [2606:4700:4407::162b:177b]:443#42.11MB/s-Cf-new-V6
 47.91.10.228:443#42.01MB/s-SJC-San-Jose
 b-cfip.jkbotjk.kdns.fr:443#41.95MB/s-b-cfip.jkbotjk.kdns.fr
+cf.090227.xyz:443#40.27MB/s-SG-vless
 [2606:4700:4408::6812:2940]:443#40.25MB/s-SIN-Singapore
 172.64.229.59:443#40.17MB/s-NRT-Tokyo
 saas.sin.fan:443#39.99MB/s-HK-vless
@@ -58,6 +59,7 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 1994ruiwen.com:443#27.32MB/s-1994ruiwen.com
 [2606:4700:ff00::4ce2:858a]:443#27.07MB/s-OvEOgf9E
 14c6de6a.baiduapk.cn:443#27.06MB/s-美国东部纽约1-X-|-0x
+[2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#26.70MB/s-优选IPv6_SIN新加坡_73.83-#4-WS
 [2606:4700:9a66:1e54:efba:719f:a3e4:d2a6]:443#26.67MB/s-Next-outlook-V6
 sub.danfeng.eu.org:443#26.65MB/s-TW-vless
 [2606:4700:4409::b16f:bea8]:443#26.65MB/s-Cf-new-V6
@@ -82,7 +84,6 @@ cf6b46b8.baiduapk.cn:443#24.30MB/s-美国西部洛杉矶1-高性能-X-|-0x
 [2a06:98c1:3109:d63c:4d65:8119:4312:e09]:443#24.07MB/s-IPv6优选-04
 faebce94.baiduapk.cn:443#24.06MB/s-Nv3YSrop
 [2606:4700:4403::88aa:6b7e]:443#23.95MB/s-qNlVu6cA
-cf.090227.xyz:443#23.94MB/s-SG-vless
 12ozprophet.com:443#23.84MB/s-12ozprophet.com
 [2a06:98c1:3100:baa2:75ee:8a9f:40af:bc56]:443#23.79MB/s-jNkEbwEz
 [2606:4700:440c::9d87:8cf2]:443#23.73MB/s-Cf-new-V6
@@ -116,3 +117,4 @@ ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 [2606:4700:4400:96e7:2c2d:8ebd:5897:f33]:443#20.42MB/s-Next-Gmail-V6
 [2606:4700:440d:5c4e:103d:efd5:e660:5bd7]:443#20.27MB/s-Shuma-V6
 9527.jkbotjk.kdns.fr:443#20.25MB/s-RT53hLj0
+104.18.43.202:443#20.07MB/s-SIN-Singapore
