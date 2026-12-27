@@ -1,6 +1,7 @@
 172.64.229.185:443#51.46MB/s-NRT-Tokyo
 fb0f325c.baiduapk.cn:443#47.91MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:ff00:5ccb:3aab:6e2b:1c0c:658e]:443#44.36MB/s-Cml-outlook-V6
+[2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443#44.20MB/s-CF-68.502Mbps
 [2606:4700:ff00::8789:6c04]:443#44.16MB/s-IPv6优选-134
 187.79.192.182:443#43.91MB/s-HKG
 172.64.229.79:443#42.56MB/s-NRT-Tokyo
@@ -19,11 +20,11 @@ saas.sin.fan:443#39.99MB/s-HK-vless
 [2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
 [2606:4700:440a::9f62:c8b7]:443#37.54MB/s-SIN-Singapore
 [2606:4700:440a::e07:2331]:443#35.67MB/s-Cml-outlook-V6
+[2606:4700:ff00::ea75:3e36]:443#35.37MB/s-IPv6优选-241
 [2606:4700:440b::6f1e:904b]:443#35.18MB/s-Cml-outlook-V6
 058a48cf.baiduapk.cn:443#35.18MB/s-瑞士1-X-|-0x
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#34.69MB/s-IPv6优选-02
 [2a06:98c1:3100:41e8:3b33:274b:209:5552]:443#34.54MB/s-优选IPv6_SIN新加坡_75.68-#2-WS
-[2606:4700:ff00::ea75:3e36]:443#34.41MB/s-IPv6优选-241
 [2606:4700::6812:1613]:443#34.05MB/s-FRA
 [2606:4700:4406::ac40:936c]:443#33.91MB/s-SIN-Singapore
 [2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443#33.86MB/s-CF-38.609Mbps
@@ -35,7 +36,7 @@ store.ubi.com:443#32.17MB/s-JP-vless
 [2606:4700:ff00:5620:16d:51e2:9b35:2f1e]:443#31.73MB/s-KkOKnVUP
 b26a2987.baiduapk.cn:443#31.24MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:ff00::db0:a88a]:443#31.19MB/s-FubLqjWH
-[2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443#31.07MB/s-CF-68.502Mbps
+144.34.159.232:443#31.15MB/s-LAX
 100percentpure.com:443#30.73MB/s-100percentpure.com
 [2606:4700:ff00:5abd:6:79ac:f127:f9dc]:443#30.45MB/s-IPv6优选-10
 cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
