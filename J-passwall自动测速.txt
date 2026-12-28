@@ -64,6 +64,7 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 172.64.229.234:443#27.75MB/s-laowang27-V4
 175b6838.baiduapk.cn:443#27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2a06:98c1:3100:7be2:e26b:9ca9:3336:dc69]:443#27.63MB/s-优选IPv6_SIN新加坡_72.35-#5-WS
+[2606:4700:8391::3d9e:b26e]:443#27.63MB/s-联通-01
 1994ruiwen.com:443#27.32MB/s-1994ruiwen.com
 [2606:4700:ff00::4ce2:858a]:443#27.07MB/s-OvEOgf9E
 14c6de6a.baiduapk.cn:443#27.06MB/s-美国东部纽约1-X-|-0x
@@ -80,7 +81,6 @@ b5086373.baiduapk.cn:443#25.27MB/s-美国西部洛杉矶1-高性能-X-|-0x
 188.164.248.143:443#25.05MB/s-SIN
 mfa.gov.ua:443#24.74MB/s-SG-vless
 [2606:4700:4401::6fdd:9b1f]:443#24.73MB/s-zeNLVBoJ
-[2606:4700:8391::3d9e:b26e]:443#24.67MB/s-联通-01
 138.128.197.18:443#24.63MB/s-LAX
 162.159.197.1:443#24.34MB/s-轻量cfnew-V4
 dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
@@ -102,7 +102,6 @@ j-cfip.jkbotjk.kdns.fr:443#23.42MB/s-j-cfip.jkbotjk.kdns.fr
 188.164.248.18:443#23.10MB/s-eWoDLI6E
 [2606:4700:440d:9cc6:8304:3138:f19d:ea47]:443#23.00MB/s-3.1-V6
 cf.008500.xyz:443#22.65MB/s-HK-vless
-[2a06:98c1:3102::d391:ceb8]:443#22.60MB/s-CF-45.409Mbps
 5fa144b8.baiduapk.cn:443#22.57MB/s-MZvDVSAX
 [2606:4700:3030:cf24:72e1:1b54:6ac1:6cae]:443#22.28MB/s-Cml-gmail-V6
 cdns.doon.eu.org:443#22.13MB/s-JP-vless
