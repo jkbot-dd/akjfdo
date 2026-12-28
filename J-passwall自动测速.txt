@@ -4,13 +4,13 @@ fb0f325c.baiduapk.cn:443#47.91MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 [2606:4700:ff00:5ccb:3aab:6e2b:1c0c:658e]:443#44.36MB/s-Cml-outlook-V6
 [2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443#44.20MB/s-CF-68.502Mbps
 [2606:4700:ff00::8789:6c04]:443#44.16MB/s-IPv6优选-134
+47.91.10.228:443#44.11MB/s-SJC-San-Jose
 187.79.192.182:443#43.91MB/s-HKG
 [2606:4700:ff00:b7b:f314:1d54:614e:4c9c]:443#43.88MB/s-加拿大Quebec蒙特利尔-|-33.71MB/s
 172.64.229.79:443#42.56MB/s-NRT-Tokyo
 cf.877774.xyz:443#42.19MB/s-HK-vless
 [2606:4700:4407::162b:177b]:443#42.11MB/s-Cf-new-V6
 [2606:4700:4406::ac40:936c]:443#42.03MB/s-SIN-Singapore
-47.91.10.228:443#42.01MB/s-SJC-San-Jose
 b-cfip.jkbotjk.kdns.fr:443#41.95MB/s-b-cfip.jkbotjk.kdns.fr
 cf.090227.xyz:443#40.27MB/s-SG-vless
 [2606:4700:4408::6812:2940]:443#40.25MB/s-SIN-Singapore
@@ -114,7 +114,6 @@ cdns.doon.eu.org:443#22.13MB/s-JP-vless
 [2606:4700:0:1add:1b83:d7a1:9dbf:60c6]:443#21.12MB/s-Next-Gmail-V6
 b0a80cc5.baiduapk.cn:443#20.98MB/s-美国西部洛杉矶1-高性能-X-|-0x
 [2606:4700:0:461d:a3e4:e693:3e02:2c35]:443#20.91MB/s-Cml-outlook-V6
-ef4acd7f.baiduapk.cn:443#20.88MB/s-kLnYZ1Do
 [2606:4700:8dd4::e368:9531]:443#20.88MB/s-联通-01
 104.18.42.28:443#20.73MB/s-edgetunnel-V4
 [2606:4700:3037:a533:64c2:77b8:c54:a238]:443#20.53MB/s-Next-outlook-V6
