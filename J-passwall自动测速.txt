@@ -39,6 +39,7 @@ b26a2987.baiduapk.cn:443#36.36MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 [2606:4700::6812:1613]:443#34.05MB/s-FRA
 [2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443#33.86MB/s-CF-38.609Mbps
 cf6b46b8.baiduapk.cn:443#33.83MB/s-美国西部洛杉矶1-高性能-X-|-0x
+100percentpure.com:443#33.82MB/s-100percentpure.com
 [2620:127:f00f:e::]:443#33.76MB/s-德国法兰克福-|-32.25MB/s
 172.64.229.174:443#32.80MB/s-NRT-Tokyo
 172.64.229.20:443#32.41MB/s-轻量cfnew-V4
@@ -48,7 +49,6 @@ store.ubi.com:443#32.17MB/s-JP-vless
 [2606:4700:ff00:5620:16d:51e2:9b35:2f1e]:443#31.73MB/s-KkOKnVUP
 [2a06:98c1:3121:c677:c614:1f96:d4bf:a723]:443#31.56MB/s-3.1-V6
 [2606:4700:300a:5127:e68c:951a:5f25:e3dd]:443#30.98MB/s-Next-outlook-V6
-100percentpure.com:443#30.73MB/s-100percentpure.com
 [2606:4700:ff00:5abd:6:79ac:f127:f9dc]:443#30.45MB/s-IPv6优选-10
 cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 [2606:4700:0:239f:9d64:af8:ecde:3bbb]:443#30.27MB/s-Cml-gmail-V6
