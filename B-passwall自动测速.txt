@@ -25,6 +25,7 @@ saas.sin.fan:443#39.99MB/s-HK-vless
 [2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
 [2606:4700:440a::9f62:c8b7]:443#37.54MB/s-SIN-Singapore
 cmb.kokk.cn:443#37.18MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X-|-0x
+b26a2987.baiduapk.cn:443#36.36MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:440a::e07:2331]:443#35.67MB/s-Cml-outlook-V6
 [2606:4700:ff00::ea75:3e36]:443#35.37MB/s-IPv6优选-241
 [2606:4700:440b::6f1e:904b]:443#35.18MB/s-Cml-outlook-V6
@@ -33,7 +34,6 @@ cmb.kokk.cn:443#37.18MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X
 [2606:4700:ff00::db0:a88a]:443#34.97MB/s-加拿大Quebec蒙特利尔-|-31.19MB/s
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#34.69MB/s-IPv6优选-02
 [2a06:98c1:3100:41e8:3b33:274b:209:5552]:443#34.54MB/s-优选IPv6_SIN新加坡_75.68-#2-WS
-b26a2987.baiduapk.cn:443#34.42MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700::6812:1613]:443#34.05MB/s-FRA
 [2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443#33.86MB/s-CF-38.609Mbps
 [2620:127:f00f:e::]:443#33.76MB/s-德国法兰克福-|-32.25MB/s
@@ -85,13 +85,11 @@ sub.danfeng.eu.org:443#26.65MB/s-TW-vless
 b5086373.baiduapk.cn:443#25.27MB/s-美国西部洛杉矶1-高性能-X-|-0x
 188.164.248.143:443#25.05MB/s-SIN
 mfa.gov.ua:443#24.74MB/s-SG-vless
-[2606:4700:4401::6fdd:9b1f]:443#24.73MB/s-zeNLVBoJ
 138.128.197.18:443#24.63MB/s-LAX
 162.159.197.1:443#24.34MB/s-轻量cfnew-V4
 dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2a06:98c1:3121:5d:1caa:56dd:a908:af7b]:443#24.23MB/s-Cf-new-V6
 [2a06:98c1:3109:d63c:4d65:8119:4312:e09]:443#24.07MB/s-IPv6优选-04
-faebce94.baiduapk.cn:443#24.06MB/s-Nv3YSrop
 172.64.153.52:443#23.87MB/s-laowang27-V4
 12ozprophet.com:443#23.84MB/s-12ozprophet.com
 [2606:4700:0:daa5:8d97:e85:71e7:2a7f]:443#23.82MB/s-Cml-outlook-V6
@@ -100,11 +98,9 @@ faebce94.baiduapk.cn:443#24.06MB/s-Nv3YSrop
 104.18.43.128:443#23.69MB/s-laowang27-V4
 5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
-[2606:4700:440f::3ab2:fe95]:443#23.47MB/s-u8c5DvuP
 j-cfip.jkbotjk.kdns.fr:443#23.42MB/s-j-cfip.jkbotjk.kdns.fr
 [2606:4700:4407:18d5:7b38:2248:b11a:d88d]:443#23.39MB/s-Next-outlook-V6
 172.64.229.119:443#23.18MB/s-laowang27-V4
-188.164.248.18:443#23.10MB/s-eWoDLI6E
 [2606:4700:440d:9cc6:8304:3138:f19d:ea47]:443#23.00MB/s-3.1-V6
 cf.008500.xyz:443#22.65MB/s-HK-vless
 5fa144b8.baiduapk.cn:443#22.57MB/s-MZvDVSAX
