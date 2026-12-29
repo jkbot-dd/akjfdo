@@ -63,6 +63,7 @@ cdns.doon.eu.org:443#28.71MB/s-JP-vless
 216.195.213.87:443#28.45MB/s-LAX
 [2606:4700:ff00:1b72:3e1a:ebd0:b9b9:603]:443#28.17MB/s-Next-outlook-V6
 [2606:4700:0:ada2:ea87:db9d:f052:89e1]:443#28.17MB/s-Cml-gmail-V6
+[2606:4700:0:daa5:8d97:e85:71e7:2a7f]:443#28.02MB/s-Cml-outlook-V6
 [2606:4700:e:80f2:1c4d:9900:822:3248]:443#27.93MB/s-IPv6优选-04
 172.64.229.195:443#27.83MB/s-3.1-V4
 172.64.229.234:443#27.75MB/s-laowang27-V4
@@ -92,7 +93,6 @@ dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 [2a06:98c1:3109:d63c:4d65:8119:4312:e09]:443#24.07MB/s-IPv6优选-04
 172.64.153.52:443#23.87MB/s-laowang27-V4
 12ozprophet.com:443#23.84MB/s-12ozprophet.com
-[2606:4700:0:daa5:8d97:e85:71e7:2a7f]:443#23.82MB/s-Cml-outlook-V6
 [2a06:98c1:3100:baa2:75ee:8a9f:40af:bc56]:443#23.79MB/s-jNkEbwEz
 172.64.229.44:443#23.78MB/s-NRT-Tokyo
 [2606:4700:440c::9d87:8cf2]:443#23.73MB/s-Cf-new-V6
