@@ -1,6 +1,7 @@
 172.64.229.185:443#51.46MB/s-NRT-Tokyo
 172.64.229.143:443#48.91MB/s-数码-V4
 fb0f325c.baiduapk.cn:443#47.91MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
+4321ebf6.baiduapk.cn:443#45.90MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 cf.877774.xyz:443#45.58MB/s-HK-vless
 [2606:4700:ff00:5ccb:3aab:6e2b:1c0c:658e]:443#44.36MB/s-Cml-outlook-V6
 [2606:4700:ff00:80fc:2485:eabc:cc85:c18b]:443#44.20MB/s-CF-68.502Mbps
@@ -12,6 +13,7 @@ cf.877774.xyz:443#45.58MB/s-HK-vless
 [2606:4700:4407::162b:177b]:443#42.11MB/s-Cf-new-V6
 [2606:4700:4406::ac40:936c]:443#42.03MB/s-SIN-Singapore
 b-cfip.jkbotjk.kdns.fr:443#41.95MB/s-b-cfip.jkbotjk.kdns.fr
+[2606:4700:4405::6812:2280]:443#41.25MB/s-SIN-Singapore
 cf.090227.xyz:443#40.27MB/s-SG-vless
 [2606:4700:4408::6812:2940]:443#40.25MB/s-SIN-Singapore
 172.64.229.59:443#40.17MB/s-NRT-Tokyo
@@ -23,6 +25,7 @@ saas.sin.fan:443#39.99MB/s-HK-vless
 [2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
 [2606:4700:440a::9f62:c8b7]:443#37.54MB/s-SIN-Singapore
 cmb.kokk.cn:443#37.18MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X-|-0x
+b26a2987.baiduapk.cn:443#36.36MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:440a::e07:2331]:443#35.67MB/s-Cml-outlook-V6
 [2606:4700:ff00::ea75:3e36]:443#35.37MB/s-IPv6优选-241
 [2606:4700:440b::6f1e:904b]:443#35.18MB/s-Cml-outlook-V6
@@ -31,7 +34,6 @@ cmb.kokk.cn:443#37.18MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X
 [2606:4700:ff00::db0:a88a]:443#34.97MB/s-加拿大Quebec蒙特利尔-|-31.19MB/s
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#34.69MB/s-IPv6优选-02
 [2a06:98c1:3100:41e8:3b33:274b:209:5552]:443#34.54MB/s-优选IPv6_SIN新加坡_75.68-#2-WS
-b26a2987.baiduapk.cn:443#34.42MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700::6812:1613]:443#34.05MB/s-FRA
 [2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443#33.86MB/s-CF-38.609Mbps
 [2620:127:f00f:e::]:443#33.76MB/s-德国法兰克福-|-32.25MB/s
@@ -60,6 +62,7 @@ cdns.doon.eu.org:443#28.71MB/s-JP-vless
 [2606:4700:4402:e94:694:d65f:b787:5a17]:443#28.68MB/s-CF-57.312Mbps
 216.195.213.87:443#28.45MB/s-LAX
 [2606:4700:ff00:1b72:3e1a:ebd0:b9b9:603]:443#28.17MB/s-Next-outlook-V6
+[2606:4700:0:ada2:ea87:db9d:f052:89e1]:443#28.17MB/s-Cml-gmail-V6
 [2606:4700:e:80f2:1c4d:9900:822:3248]:443#27.93MB/s-IPv6优选-04
 172.64.229.195:443#27.83MB/s-3.1-V4
 172.64.229.234:443#27.75MB/s-laowang27-V4
@@ -82,24 +85,22 @@ sub.danfeng.eu.org:443#26.65MB/s-TW-vless
 b5086373.baiduapk.cn:443#25.27MB/s-美国西部洛杉矶1-高性能-X-|-0x
 188.164.248.143:443#25.05MB/s-SIN
 mfa.gov.ua:443#24.74MB/s-SG-vless
-[2606:4700:4401::6fdd:9b1f]:443#24.73MB/s-zeNLVBoJ
 138.128.197.18:443#24.63MB/s-LAX
 162.159.197.1:443#24.34MB/s-轻量cfnew-V4
 dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2a06:98c1:3121:5d:1caa:56dd:a908:af7b]:443#24.23MB/s-Cf-new-V6
 [2a06:98c1:3109:d63c:4d65:8119:4312:e09]:443#24.07MB/s-IPv6优选-04
-faebce94.baiduapk.cn:443#24.06MB/s-Nv3YSrop
+172.64.153.52:443#23.87MB/s-laowang27-V4
 12ozprophet.com:443#23.84MB/s-12ozprophet.com
+[2606:4700:0:daa5:8d97:e85:71e7:2a7f]:443#23.82MB/s-Cml-outlook-V6
 [2a06:98c1:3100:baa2:75ee:8a9f:40af:bc56]:443#23.79MB/s-jNkEbwEz
 [2606:4700:440c::9d87:8cf2]:443#23.73MB/s-Cf-new-V6
 104.18.43.128:443#23.69MB/s-laowang27-V4
 5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
-[2606:4700:440f::3ab2:fe95]:443#23.47MB/s-u8c5DvuP
 j-cfip.jkbotjk.kdns.fr:443#23.42MB/s-j-cfip.jkbotjk.kdns.fr
 [2606:4700:4407:18d5:7b38:2248:b11a:d88d]:443#23.39MB/s-Next-outlook-V6
 172.64.229.119:443#23.18MB/s-laowang27-V4
-188.164.248.18:443#23.10MB/s-eWoDLI6E
 [2606:4700:440d:9cc6:8304:3138:f19d:ea47]:443#23.00MB/s-3.1-V6
 cf.008500.xyz:443#22.65MB/s-HK-vless
 5fa144b8.baiduapk.cn:443#22.57MB/s-MZvDVSAX
@@ -114,6 +115,7 @@ b0a80cc5.baiduapk.cn:443#20.98MB/s-美国西部洛杉矶1-高性能-X-|-0x
 [2606:4700:0:461d:a3e4:e693:3e02:2c35]:443#20.91MB/s-Cml-outlook-V6
 [2606:4700:8dd4::e368:9531]:443#20.88MB/s-联通-01
 104.18.42.28:443#20.73MB/s-edgetunnel-V4
+[2606:4700:4401:f916:ccda:5909:e9cb:8b26]:443#20.72MB/s-Next-Gmail-V6
 [2606:4700:3037:a533:64c2:77b8:c54:a238]:443#20.53MB/s-Next-outlook-V6
 [2606:4700:4400:96e7:2c2d:8ebd:5897:f33]:443#20.42MB/s-Next-Gmail-V6
 [2606:4700:440d:5c4e:103d:efd5:e660:5bd7]:443#20.27MB/s-Shuma-V6
