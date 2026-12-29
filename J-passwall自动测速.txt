@@ -13,6 +13,7 @@ cf.877774.xyz:443#45.58MB/s-HK-vless
 [2606:4700:4407::162b:177b]:443#42.11MB/s-Cf-new-V6
 [2606:4700:4406::ac40:936c]:443#42.03MB/s-SIN-Singapore
 b-cfip.jkbotjk.kdns.fr:443#41.95MB/s-b-cfip.jkbotjk.kdns.fr
+cmb.kokk.cn:443#41.39MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X-|-0x
 [2606:4700:4405::6812:2280]:443#41.25MB/s-SIN-Singapore
 cf.090227.xyz:443#40.27MB/s-SG-vless
 [2606:4700:4408::6812:2940]:443#40.25MB/s-SIN-Singapore
@@ -24,7 +25,6 @@ saas.sin.fan:443#39.99MB/s-HK-vless
 [2606:4700:4402:a315:c6d3:9429:89c9:c3b4]:443#38.23MB/s-Next-outlook-V6
 [2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
 [2606:4700:440a::9f62:c8b7]:443#37.54MB/s-SIN-Singapore
-cmb.kokk.cn:443#37.18MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X-|-0x
 [2606:4700:ff00:6177:894e:4f9c:e17a:c29a]:443#37.17MB/s-IPv6优选-49
 b26a2987.baiduapk.cn:443#36.36MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:440a::e07:2331]:443#35.67MB/s-Cml-outlook-V6
