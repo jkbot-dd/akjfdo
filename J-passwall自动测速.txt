@@ -110,7 +110,6 @@ j-cfip.jkbotjk.kdns.fr:443#23.42MB/s-j-cfip.jkbotjk.kdns.fr
 [2606:4700:4407:18d5:7b38:2248:b11a:d88d]:443#23.39MB/s-Next-outlook-V6
 172.64.229.119:443#23.18MB/s-laowang27-V4
 [2606:4700:440d:9cc6:8304:3138:f19d:ea47]:443#23.00MB/s-3.1-V6
-5fa144b8.baiduapk.cn:443#22.57MB/s-MZvDVSAX
 [2606:4700:3030:cf24:72e1:1b54:6ac1:6cae]:443#22.28MB/s-Cml-gmail-V6
 [2606:4700:4401:95c8:1ae9:f9e3:e885:227f]:443#22.11MB/s-Next-Gmail-V6
 87bfe7f4.baiduapk.cn:443#21.78MB/s-阿联酋-阿布扎比1-X-|-0x
