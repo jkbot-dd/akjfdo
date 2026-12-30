@@ -32,6 +32,7 @@ cdns.doon.eu.org:443#35.94MB/s-JP-vless
 [2606:4700:ff00::ea75:3e36]:443#35.37MB/s-IPv6优选-241
 144.34.159.232:443#35.30MB/s-LAX
 [2606:4700:4403:1fc1:7b01:bf33:4601:858b]:443#35.29MB/s-Next-outlook-V6
+j-cfip.jkbotjk.kdns.fr:443#35.24MB/s-j-cfip.jkbotjk.kdns.fr
 [2a06:98c1:310d::ac40:938d]:443#35.20MB/s-SIN-Singapore
 [2606:4700:440b::6f1e:904b]:443#35.18MB/s-Cml-outlook-V6
 058a48cf.baiduapk.cn:443#35.18MB/s-瑞士1-X-|-0x
@@ -59,7 +60,6 @@ store.ubi.com:443#32.17MB/s-JP-vless
 [2606:4700:ff00:5abd:6:79ac:f127:f9dc]:443#30.45MB/s-IPv6优选-10
 cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 [2606:4700:0:239f:9d64:af8:ecde:3bbb]:443#30.27MB/s-Cml-gmail-V6
-j-cfip.jkbotjk.kdns.fr:443#29.68MB/s-j-cfip.jkbotjk.kdns.fr
 104.18.39.124:443#29.65MB/s-edgetunnel-V4
 [2606:4700:ff00:7418:1c6c:f5a7:a72e:76fd]:443#29.33MB/s-yg4H9qcs
 [2606:4700:e:c7a1:5ab:f951:4ac5:d773]:443#29.32MB/s-IPv6优选-03
