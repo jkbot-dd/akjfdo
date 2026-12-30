@@ -32,6 +32,7 @@ cdns.doon.eu.org:443#35.94MB/s-JP-vless
 [2606:4700:ff00::ea75:3e36]:443#35.37MB/s-IPv6优选-241
 144.34.159.232:443#35.30MB/s-LAX
 [2606:4700:4403:1fc1:7b01:bf33:4601:858b]:443#35.29MB/s-Next-outlook-V6
+j-cfip.jkbotjk.kdns.fr:443#35.24MB/s-j-cfip.jkbotjk.kdns.fr
 [2a06:98c1:310d::ac40:938d]:443#35.20MB/s-SIN-Singapore
 [2606:4700:440b::6f1e:904b]:443#35.18MB/s-Cml-outlook-V6
 058a48cf.baiduapk.cn:443#35.18MB/s-瑞士1-X-|-0x
@@ -107,7 +108,6 @@ dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 104.18.43.128:443#23.69MB/s-laowang27-V4
 5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
-j-cfip.jkbotjk.kdns.fr:443#23.42MB/s-j-cfip.jkbotjk.kdns.fr
 [2606:4700:4407:18d5:7b38:2248:b11a:d88d]:443#23.39MB/s-Next-outlook-V6
 91a1d182.baiduapk.cn:443#23.36MB/s-瑞士1-X-|-0x
 172.64.229.119:443#23.18MB/s-laowang27-V4
