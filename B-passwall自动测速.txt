@@ -26,7 +26,9 @@ saas.sin.fan:443#39.99MB/s-HK-vless
 [2606:4700:4402:a315:c6d3:9429:89c9:c3b4]:443#38.23MB/s-Next-outlook-V6
 [2a06:98c1:3100::2214:bd39]:443#37.99MB/s-3.1-V6
 [2606:4700:440a::9f62:c8b7]:443#37.54MB/s-SIN-Singapore
+[2a06:98c1:3101::ac40:92d0]:443#37.38MB/s-SIN-Singapore
 [2606:4700:ff00:6177:894e:4f9c:e17a:c29a]:443#37.17MB/s-IPv6优选-49
+[2620:127:f00f:9924:12da:899e:ead1:a7fd]:443#37.03MB/s-IPv6优选-02
 cdns.doon.eu.org:443#35.94MB/s-JP-vless
 [2606:4700:440a::e07:2331]:443#35.67MB/s-Cml-outlook-V6
 [2606:4700:ff00::ea75:3e36]:443#35.37MB/s-IPv6优选-241
@@ -53,6 +55,7 @@ cf6b46b8.baiduapk.cn:443#33.83MB/s-美国西部洛杉矶1-高性能-X-|-0x
 store.ubi.com:443#32.17MB/s-JP-vless
 [2606:4700:ff00:9557:7c96:c6b1:4d58:c206]:443#31.99MB/s-CF-66.05Mbps
 [2606:4700:4400:db09:7e5b:a9b7:c2ca:766b]:443#31.95MB/s-IPv6优选-02
+[2a06:98c1:3109::6812:27d8]:443#31.71MB/s-SIN-Singapore
 [2a06:98c1:3121:c677:c614:1f96:d4bf:a723]:443#31.56MB/s-3.1-V6
 [2a06:98c1:3120:c39b:f77:4fc1:b18b:c12]:443#31.07MB/s-Cf-new-V6
 [2606:4700:300a:5127:e68c:951a:5f25:e3dd]:443#30.98MB/s-Next-outlook-V6
@@ -96,7 +99,6 @@ b5086373.baiduapk.cn:443#25.27MB/s-美国西部洛杉矶1-高性能-X-|-0x
 104.18.43.202:443#24.75MB/s-SIN-Singapore
 mfa.gov.ua:443#24.74MB/s-SG-vless
 138.128.197.18:443#24.63MB/s-LAX
-162.159.197.1:443#24.34MB/s-轻量cfnew-V4
 dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2a06:98c1:3121:5d:1caa:56dd:a908:af7b]:443#24.23MB/s-Cf-new-V6
 [2606:4700:4403:e6fb:1dc7:a511:e74:5f65]:443#24.13MB/s-Cml-gmail-V6
@@ -108,16 +110,18 @@ dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 104.18.43.128:443#23.69MB/s-laowang27-V4
 5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
+[2606:4700:0:e9a4:2591:5da7:84a0:ecec]:443#23.51MB/s-3.1-V6
+db8329ea.baiduapk.cn:443#23.41MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2606:4700:4407:18d5:7b38:2248:b11a:d88d]:443#23.39MB/s-Next-outlook-V6
 91a1d182.baiduapk.cn:443#23.36MB/s-瑞士1-X-|-0x
 172.64.229.119:443#23.18MB/s-laowang27-V4
 [2606:4700:440d:9cc6:8304:3138:f19d:ea47]:443#23.00MB/s-3.1-V6
+[2606:4700::70a4:f744:78c0:d11e]:443#22.97MB/s-3.1-V6
 [2606:4700:3030:cf24:72e1:1b54:6ac1:6cae]:443#22.28MB/s-Cml-gmail-V6
 [2606:4700:4401:95c8:1ae9:f9e3:e885:227f]:443#22.11MB/s-Next-Gmail-V6
 87bfe7f4.baiduapk.cn:443#21.78MB/s-阿联酋-阿布扎比1-X-|-0x
 [2606:4700:10:4c6:ba4f:7c39:5510:1b2b]:443#21.71MB/s-Next-outlook-V6
 172.64.155.32:443#21.54MB/s-3.1-V4
-9e355828.baiduapk.cn:443#21.53MB/s-美国西部洛杉矶1-高性能-X-|-0x
 [2606:4700:4406:eb45:a199:947:a333:3339]:443#21.40MB/s-Next-Gmail-V6
 [2606:4700:0:1add:1b83:d7a1:9dbf:60c6]:443#21.12MB/s-Next-Gmail-V6
 b0a80cc5.baiduapk.cn:443#20.98MB/s-美国西部洛杉矶1-高性能-X-|-0x
