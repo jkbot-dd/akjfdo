@@ -107,7 +107,6 @@ dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 [2606:4700:440d::e9a0:78a1]:443#24.07MB/s-CF-46.644Mbps
 172.64.153.52:443#23.87MB/s-laowang27-V4
 12ozprophet.com:443#23.84MB/s-12ozprophet.com
-[2606:4700:440c::9d87:8cf2]:443#23.73MB/s-Cf-new-V6
 104.18.43.128:443#23.69MB/s-laowang27-V4
 5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
@@ -118,6 +117,7 @@ db8329ea.baiduapk.cn:443#23.41MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 172.64.229.119:443#23.18MB/s-laowang27-V4
 [2606:4700:440d:9cc6:8304:3138:f19d:ea47]:443#23.00MB/s-3.1-V6
 [2606:4700::70a4:f744:78c0:d11e]:443#22.97MB/s-3.1-V6
+[2606:4700:9645:edec:77fb:9137:5053:e919]:443#22.88MB/s-Next-Gmail-V6
 [2606:4700:3030:cf24:72e1:1b54:6ac1:6cae]:443#22.28MB/s-Cml-gmail-V6
 [2606:4700:4401:95c8:1ae9:f9e3:e885:227f]:443#22.11MB/s-Next-Gmail-V6
 87bfe7f4.baiduapk.cn:443#21.78MB/s-阿联酋-阿布扎比1-X-|-0x
