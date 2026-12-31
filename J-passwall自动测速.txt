@@ -45,6 +45,7 @@ j-cfip.jkbotjk.kdns.fr:443#35.24MB/s-j-cfip.jkbotjk.kdns.fr
 [2606:4700:e:c7a1:5ab:ab7a:c666:8a3c]:443#34.69MB/s-IPv6优选-02
 [2a06:98c1:3100:41e8:3b33:274b:209:5552]:443#34.54MB/s-优选IPv6_SIN新加坡_75.68-#2-WS
 [2606:4700::6812:1613]:443#34.05MB/s-FRA
+141.98.197.42:443#34.05MB/s-3.1-V4
 [2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443#33.86MB/s-CF-38.609Mbps
 cf6b46b8.baiduapk.cn:443#33.83MB/s-美国西部洛杉矶1-高性能-X-|-0x
 100percentpure.com:443#33.82MB/s-100percentpure.com
@@ -89,7 +90,6 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#26.70MB/s-优选IPv6_SIN新加坡_73.83-#4-WS
 [2606:4700:9a66:1e54:efba:719f:a3e4:d2a6]:443#26.67MB/s-Next-outlook-V6
 sub.danfeng.eu.org:443#26.65MB/s-TW-vless
-141.98.197.42:443#26.43MB/s-edgetunnel-V4
 [2606:4700:8d9b::9683:d9da]:443#26.34MB/s-Next-Gmail-V6
 [2a06:98c1:3104::43f6:b272]:443#26.28MB/s-IPv6优选-01
 172.64.229.161:443#26.26MB/s-NRT-Tokyo
