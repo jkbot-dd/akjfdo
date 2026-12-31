@@ -21,6 +21,7 @@ cf.090227.xyz:443#40.27MB/s-SG-vless
 172.64.229.59:443#40.17MB/s-NRT-Tokyo
 saas.sin.fan:443#39.99MB/s-HK-vless
 172.64.229.181:443#39.82MB/s-laowang27-V4
+141.98.197.42:443#39.58MB/s-3.1-V4
 [2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#38.63MB/s-IPv6优选-113
 139.162.70.21:443#38.39MB/s-edgetunnel-V4
 [2606:4700:4402:a315:c6d3:9429:89c9:c3b4]:443#38.23MB/s-Next-outlook-V6
@@ -46,7 +47,6 @@ j-cfip.jkbotjk.kdns.fr:443#35.24MB/s-j-cfip.jkbotjk.kdns.fr
 [2a06:98c1:3100:41e8:3b33:274b:209:5552]:443#34.54MB/s-优选IPv6_SIN新加坡_75.68-#2-WS
 100percentpure.com:443#34.34MB/s-100percentpure.com
 [2606:4700::6812:1613]:443#34.05MB/s-FRA
-141.98.197.42:443#34.05MB/s-3.1-V4
 [2a06:98c1:3106:a1cd:4c0e:1152:59d1:39ee]:443#33.86MB/s-CF-38.609Mbps
 cf6b46b8.baiduapk.cn:443#33.83MB/s-美国西部洛杉矶1-高性能-X-|-0x
 [2620:127:f00f:e::]:443#33.76MB/s-德国法兰克福-|-32.25MB/s
@@ -107,7 +107,6 @@ dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 [2a06:98c1:3109:d63c:4d65:8119:4312:e09]:443#24.07MB/s-IPv6优选-04
 [2606:4700:440d::e9a0:78a1]:443#24.07MB/s-CF-46.644Mbps
 172.64.153.52:443#23.87MB/s-laowang27-V4
-12ozprophet.com:443#23.84MB/s-12ozprophet.com
 104.18.43.128:443#23.69MB/s-laowang27-V4
 5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
