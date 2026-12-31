@@ -100,7 +100,6 @@ b86eac5e.baiduapk.cn:443#25.63MB/s-美国东部纽约1-X-|-0x
 b5086373.baiduapk.cn:443#25.27MB/s-美国西部洛杉矶1-高性能-X-|-0x
 104.18.43.202:443#24.75MB/s-SIN-Singapore
 mfa.gov.ua:443#24.74MB/s-SG-vless
-138.128.197.18:443#24.63MB/s-LAX
 dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2a06:98c1:3121:5d:1caa:56dd:a908:af7b]:443#24.23MB/s-Cf-new-V6
 [2606:4700:4403:e6fb:1dc7:a511:e74:5f65]:443#24.13MB/s-Cml-gmail-V6
