@@ -97,7 +97,6 @@ sub.danfeng.eu.org:443#26.65MB/s-TW-vless
 172.64.229.44:443#25.98MB/s-NRT-Tokyo
 b86eac5e.baiduapk.cn:443#25.63MB/s-美国东部纽约1-X-|-0x
 104.18.38.210:443#25.39MB/s-laowang27-V4
-b5086373.baiduapk.cn:443#25.27MB/s-美国西部洛杉矶1-高性能-X-|-0x
 104.18.43.202:443#24.75MB/s-SIN-Singapore
 mfa.gov.ua:443#24.74MB/s-SG-vless
 dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
@@ -130,5 +129,4 @@ b0a80cc5.baiduapk.cn:443#20.98MB/s-美国西部洛杉矶1-高性能-X-|-0x
 [2606:4700:4401:f916:ccda:5909:e9cb:8b26]:443#20.72MB/s-Next-Gmail-V6
 [2606:4700:3037:a533:64c2:77b8:c54:a238]:443#20.53MB/s-Next-outlook-V6
 [2606:4700:4400:96e7:2c2d:8ebd:5897:f33]:443#20.42MB/s-Next-Gmail-V6
-[2606:4700:440d:5c4e:103d:efd5:e660:5bd7]:443#20.27MB/s-Shuma-V6
 9527.jkbotjk.kdns.fr:443#20.25MB/s-RT53hLj0
