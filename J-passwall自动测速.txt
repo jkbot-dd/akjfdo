@@ -82,9 +82,9 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 175b6838.baiduapk.cn:443#27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2a06:98c1:3100:7be2:e26b:9ca9:3336:dc69]:443#27.63MB/s-优选IPv6_SIN新加坡_72.35-#5-WS
 [2606:4700:8391::3d9e:b26e]:443#27.63MB/s-联通-01
+[2606:4700:ff00::4ce2:858a]:443#27.35MB/s-IPv6优选-180
 1994ruiwen.com:443#27.32MB/s-1994ruiwen.com
 172.64.149.144:443#27.27MB/s-轻量cfnew-V4
-[2606:4700:ff00::4ce2:858a]:443#27.07MB/s-OvEOgf9E
 14c6de6a.baiduapk.cn:443#27.06MB/s-美国东部纽约1-X-|-0x
 [2606:4700:4403:965d:4591:c374:1d75:3db0]:443#26.90MB/s-Shuma-V6
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#26.70MB/s-优选IPv6_SIN新加坡_73.83-#4-WS
@@ -107,7 +107,6 @@ dbea54db.baiduapk.cn:443#24.27MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 [2606:4700:440d::e9a0:78a1]:443#24.07MB/s-CF-46.644Mbps
 172.64.153.52:443#23.87MB/s-laowang27-V4
 104.18.43.128:443#23.69MB/s-laowang27-V4
-5f503213.baiduapk.cn:443#23.68MB/s-荷兰1-高性能-X-|-0x
 1dayinjune.com:443#23.67MB/s-1dayinjune.com
 [2606:4700:0:e9a4:2591:5da7:84a0:ecec]:443#23.51MB/s-3.1-V6
 db8329ea.baiduapk.cn:443#23.41MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
