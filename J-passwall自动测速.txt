@@ -89,6 +89,7 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 [2a06:98c1:3100:e024:e4ee:520:ce9a:bdd6]:443#26.70MB/s-优选IPv6_SIN新加坡_73.83-#4-WS
 [2606:4700:9a66:1e54:efba:719f:a3e4:d2a6]:443#26.67MB/s-Next-outlook-V6
 sub.danfeng.eu.org:443#26.65MB/s-TW-vless
+141.98.197.42:443#26.43MB/s-edgetunnel-V4
 [2606:4700:8d9b::9683:d9da]:443#26.34MB/s-Next-Gmail-V6
 [2a06:98c1:3104::43f6:b272]:443#26.28MB/s-IPv6优选-01
 172.64.229.161:443#26.26MB/s-NRT-Tokyo
