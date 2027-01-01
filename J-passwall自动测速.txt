@@ -92,7 +92,6 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 sub.danfeng.eu.org:443#26.65MB/s-TW-vless
 [2606:4700:8d9b::9683:d9da]:443#26.34MB/s-Next-Gmail-V6
 [2a06:98c1:3104::43f6:b272]:443#26.28MB/s-IPv6优选-01
-172.64.229.161:443#26.26MB/s-NRT-Tokyo
 [2606:4700:0:f53a:b75e:5cf6:327b:7993]:443#26.22MB/s-Cml-outlook-V6
 [2a06:98c1:3109:d63c:4d65:8119:4312:e09]:443#26.13MB/s-IPv6优选-04
 172.64.229.44:443#25.98MB/s-NRT-Tokyo
@@ -125,10 +124,10 @@ db8329ea.baiduapk.cn:443#23.41MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 [2606:4700:4406:eb45:a199:947:a333:3339]:443#21.40MB/s-Next-Gmail-V6
 [2606:4700:0:1add:1b83:d7a1:9dbf:60c6]:443#21.12MB/s-Next-Gmail-V6
 b0a80cc5.baiduapk.cn:443#20.98MB/s-美国西部洛杉矶1-高性能-X-|-0x
-[2606:4700:0:461d:a3e4:e693:3e02:2c35]:443#20.91MB/s-Cml-outlook-V6
 [2606:4700:8dd4::e368:9531]:443#20.88MB/s-联通-01
 [2606:4700:8395::f6ba:da9f]:443#20.72MB/s-Next-outlook-V6
 [2606:4700:4401:f916:ccda:5909:e9cb:8b26]:443#20.72MB/s-Next-Gmail-V6
 [2606:4700:3037:a533:64c2:77b8:c54:a238]:443#20.53MB/s-Next-outlook-V6
 [2606:4700:4400:96e7:2c2d:8ebd:5897:f33]:443#20.42MB/s-Next-Gmail-V6
 9527.jkbotjk.kdns.fr:443#20.25MB/s-RT53hLj0
+[2606:4700:ff00:a5f9:f019:e4c4:5a11:cfd]:443#20.19MB/s-CF-66.906Mbps
