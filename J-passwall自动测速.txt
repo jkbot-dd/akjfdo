@@ -16,10 +16,10 @@ cf.877774.xyz:443#45.58MB/s-HK-vless
 b-cfip.jkbotjk.kdns.fr:443#41.95MB/s-b-cfip.jkbotjk.kdns.fr
 cmb.kokk.cn:443#41.39MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X-|-0x
 [2606:4700:4405::6812:2280]:443#41.25MB/s-SIN-Singapore
+saas.sin.fan:443#41.22MB/s-HK-vless
 cf.090227.xyz:443#40.27MB/s-SG-vless
 [2606:4700:4408::6812:2940]:443#40.25MB/s-SIN-Singapore
 172.64.229.59:443#40.17MB/s-NRT-Tokyo
-saas.sin.fan:443#39.99MB/s-HK-vless
 172.64.229.181:443#39.82MB/s-laowang27-V4
 141.98.197.42:443#39.58MB/s-3.1-V4
 [2606:4700:ff00:b682:a4e8:e0df:3872:2258]:443#38.63MB/s-IPv6优选-113
@@ -69,7 +69,6 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 [2606:4700:0:239f:9d64:af8:ecde:3bbb]:443#30.27MB/s-Cml-gmail-V6
 104.18.39.124:443#29.65MB/s-edgetunnel-V4
 199.168.140.119:443#29.40MB/s-LAX
-[2606:4700:ff00:7418:1c6c:f5a7:a72e:76fd]:443#29.33MB/s-yg4H9qcs
 [2606:4700:e:c7a1:5ab:f951:4ac5:d773]:443#29.32MB/s-IPv6优选-03
 [2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443#28.79MB/s-IPv6优选-01
 [2606:4700:ff00:1b72:3e1a:ebd0:b9b9:603]:443#28.17MB/s-Next-outlook-V6
@@ -78,7 +77,6 @@ cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 [2606:4700:0:daa5:8d97:e85:71e7:2a7f]:443#28.02MB/s-Cml-outlook-V6
 172.64.229.195:443#27.83MB/s-3.1-V4
 172.64.229.234:443#27.75MB/s-laowang27-V4
-175b6838.baiduapk.cn:443#27.67MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0x
 [2a06:98c1:3100:7be2:e26b:9ca9:3336:dc69]:443#27.63MB/s-优选IPv6_SIN新加坡_72.35-#5-WS
 [2606:4700:8391::3d9e:b26e]:443#27.63MB/s-联通-01
 [2606:4700:ff00::4ce2:858a]:443#27.35MB/s-IPv6优选-180
