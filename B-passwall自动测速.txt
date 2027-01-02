@@ -12,9 +12,9 @@ cf.877774.xyz:443#45.58MB/s-HK-vless
 [2606:4700:ff00:b7b:f314:1d54:614e:4c9c]:443#43.88MB/s-加拿大Quebec蒙特利尔-|-33.71MB/s
 172.64.229.79:443#42.56MB/s-NRT-Tokyo
 [2606:4700:4407::162b:177b]:443#42.11MB/s-Cf-new-V6
+cmb.kokk.cn:443#42.03MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X-|-0x
 [2606:4700:4406::ac40:936c]:443#42.03MB/s-SIN-Singapore
 b-cfip.jkbotjk.kdns.fr:443#41.95MB/s-b-cfip.jkbotjk.kdns.fr
-cmb.kokk.cn:443#41.39MB/s-美国西部洛杉矶2-移动优化-高性能-10Gbps-X-|-0x
 [2606:4700:4405::6812:2280]:443#41.25MB/s-SIN-Singapore
 saas.sin.fan:443#41.22MB/s-HK-vless
 cf.090227.xyz:443#40.27MB/s-SG-vless
@@ -71,8 +71,8 @@ db8329ea.baiduapk.cn:443#30.82MB/s-美国西部洛杉矶2-高性能-10Gbps-X-|-0
 [2606:4700:ff00:5abd:6:79ac:f127:f9dc]:443#30.45MB/s-IPv6优选-10
 cf70bff3.baiduapk.cn:443#30.41MB/s-美国东部纽约1-X-|-0x
 [2606:4700:0:239f:9d64:af8:ecde:3bbb]:443#30.27MB/s-Cml-gmail-V6
+199.168.140.119:443#30.26MB/s-LAX
 [2606:4700:ff00:a5f9:f019:e4c4:5a11:cfd]:443#29.61MB/s-CF-66.906Mbps
-199.168.140.119:443#29.40MB/s-LAX
 [2606:4700:e:c7a1:5ab:f951:4ac5:d773]:443#29.32MB/s-IPv6优选-03
 [2606:4700:e:80f2:1c4d:1b54:3ea5:af24]:443#28.79MB/s-IPv6优选-01
 [2606:4700:ff00:1b72:3e1a:ebd0:b9b9:603]:443#28.17MB/s-Next-outlook-V6
